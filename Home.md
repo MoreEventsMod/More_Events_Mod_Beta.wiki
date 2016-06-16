@@ -7,9 +7,9 @@ Welcome! This wiki documents a variety of important information for the More Eve
 * If you need to coordinate with team members but don't know with whom or if you want a decision by someone with authority, use the [[Team Leaders|Team-Leaders]] list to see who to contact.
 
 #Guides
-* If you are a beginner to both git and GitHub, I recommend [[getting started with GitHub Desktop|Guides/Github-Desktop-Tutorial]]. If you plan on using some of the advanced functionality of git, you may prefer to [[get started with git directly|Guides/Git-Tutorial]].
+* If you are a beginner to both git and GitHub, I recommend [[getting started with GitHub Desktop|Github-Desktop-Tutorial]]. If you plan on using some of the advanced functionality of git, you may prefer to [[get started with git directly|Git-Tutorial]].
 * Do you need to submit a bug report or other issue? Learn how to use the [[GitHub issue tracker|Issue-Tracker-Tutorial]].
-* Learn [[how to test our mod|Guides/Testing-Tutorial]] using the Stellaris console
+* Learn [[how to test our mod|Testing-Tutorial]] using the Stellaris console
 
 #Links
 * Syntax highlighting for coders: [Sublime](https://github.com/Zednosius/StellarisSublime), [Notepad++](https://forum.paradoxplaza.com/forum/index.php?threads/notepad-stellaris-syntax-highlighting-file.938758/)
