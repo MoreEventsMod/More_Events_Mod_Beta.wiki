@@ -6,5 +6,5 @@
 
 #For Coders
 * At the moment the brainworm crisis needs some serious attention. We're likely removing it from the next stable version if we don't get it rewritten and fixed before that's published. (We'll of course put it back in once it's working again, but still, save the brainworms!)
-* Testing and bugfixing is always good! Take a look at the [Issue tracker](https://github.com/VonMourn/More_Events_Mod_Beta/issues), or see which [[partially completed features|Features#in-progress]] need testing.
+* Testing and bugfixing is always good! Take a look at the [Issue tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues), or see which [[partially completed features|Features#in-progress]] need testing.
 * Code and test one of the [anomalies that has already been written up](https://docs.google.com/document/d/18mmeUjJSsvviRNUKifmr_tTFcpy2s6FsdziwOFREZ2s).
