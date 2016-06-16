@@ -3,6 +3,10 @@ Looking for something to do? Here are some ideas that you could start working on
 Note that the titles are sometimes quickly written by whoever put the idea into the wiki, and they may not be a good reflection of the intent of the idea's author and/or may be inappropriate for use as the actual event title.
 
 #Unclaimed Ideas
+##Extinct Abductors
+_Idea by Malthus_
+you find a world with ruins of an ancient civilization but what buffles your scientists is the fact that they find remains of your own species among alien ones, later finding out that these were abducted and experimented on. these aliens resambling demons of your peoples myths
+
 ##NGO Proselytizers
 _Idea by Squid_  
 Democratic crusaders set up NGOs on your planets which attract some of your pops into pro-democracy factions in oligarchies and autocracies, but also provide energy, mineral, and food bonuses. If you refuse the NGOs they instead send intelligence agents to sow chaos.
