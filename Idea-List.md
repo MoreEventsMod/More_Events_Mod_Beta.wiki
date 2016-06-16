@@ -4,7 +4,7 @@ Note that the titles are sometimes quickly written by whoever put the idea into 
 
 #Unclaimed Ideas
 ##Extinct Abductors
-_Idea by Malthus_
+_Idea by Malthus_ 
 you find a world with ruins of an ancient civilization but what buffles your scientists is the fact that they find remains of your own species among alien ones, later finding out that these were abducted and experimented on. these aliens resambling demons of your peoples myths
 
 ##NGO Proselytizers
