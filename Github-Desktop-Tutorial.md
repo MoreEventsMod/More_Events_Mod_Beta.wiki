@@ -3,7 +3,9 @@ If you have not used git or GitHub before, and are not planning on using particu
 Warning: I use git, not GitHub Desktop, for my own changes. I've gone through this myself and believe my tutorial is correct, but it is possible I have overlooked something important. *Please* ask if you are confused, if you have any questions, or if you believe I'm in error.
 
 ##GitHub Account
-I recommend setting up a GitHub account prior to installing GitHub Desktop. If you do not already have one, you can create your account [here](https://github.com/join). Once you have an account, you should create a *fork* of the main project by going to https://github.com/VonMourn/More_Events_Mod_Beta while logged in and clicking the "Fork" button at the top right.
+I recommend setting up a GitHub account prior to installing GitHub Desktop. If you do not already have one, you can create your account [here](https://github.com/join). Once you have an account, you should create a *fork* of the main project by going to https://github.com/MoreEventsMod/More_Events_Mod_Beta while logged in and clicking the "Fork" button at the top right.
+
+Once you've set up your account, you may wish to poke an Admin to be added to the More Events Mod organization, but this is optional.
 
 ##Installation
 First [download GitHub Desktop](https://desktop.github.com/). Run the installation file you downloaded; it will walk you through the installation process, and will automatically start the program at the end of installation.
