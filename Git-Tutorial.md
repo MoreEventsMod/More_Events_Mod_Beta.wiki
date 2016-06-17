@@ -102,8 +102,7 @@ Verify that the "base fork" is the MoreEventMod organization's version of the re
 
 Know that until our admins accept your request, any changes you push to this branch of your repository on GitHub will also be added to your pull request. This is useful if you have last minute corrections or additions, but if you want to work on something else, you need to do so in a different branch (at least until your pull request has been accepted).
 
-Pulling (getting newer versions of the project)
-
+#Pulling (getting newer versions of the project)
 If you want to get a more recent version of our project (i.e., if someone else has made changes and you want them on your computer), you will need to pull from GitHub. To do this, first commit your current work, then type
 
     git checkout [branchname]
@@ -118,8 +117,7 @@ This will download the latest version of our mod and merge it with your current 
 
 **Warning:** You should not pull if you have uncommitted changes.
 
-Merging (combining branches)
-
+#Merging (combining branches)
 When discussing pulling, I mentioned that it merges the update with your current work. This merging is a primary feature of git. It will attempt to intelligently combine the files from the update with the files you have worked on to produce files containing both sets of features. Usually it's quite good at this, but sometimes it fails, in which case you get merge conflicts. These have to be resolved by manually editing the files with conflicts to combine the two versions. To see which files have conflicts, type "git status". You can abort an in-progress merge that has conflicts with `git merge --abort`
 
 You can also merge your own branches even without pulling. For example, perhaps you want to test several features you changed at the same time. To do this, you will first create a new branch that will contain the code you want to test. For this example, I will name the branch `my-test-branch`. First, checkout the branch of one of the features to be tested, say `feature-1':
