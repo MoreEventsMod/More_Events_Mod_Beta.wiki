@@ -5,8 +5,12 @@ Our project has a number of branches. We have three **main** branches, the speci
 #The Submission Branch `master`
 The `master` branch is where brand new features are submitted. If your code creates a new feature, you should submit your pull request to this branch. If you are adding multiple features, please code them in separate branches and submit these branches through separate pull requests; this enables us to set up the feature branches properly. (See the feature branches section for what counts as a feature.)
 
+Since new features are to be submitted to `master`, when you are ready to code a new feature start by checking out the current `master` branch from the main repository and make your additions from this code.
+
 #The Feature Branches
 Each feature has its own branch (except features that were introduced before this branch structure). Changes to existing features should be submitted to the appropriate feature branch. A "feature" should be something like an event chain or an anomaly -- a unit of code that you can't split into sub-parts without breaking it and which is (mostly) independent of other code. 
+
+Since changes to features are to be submitted to the appropriate feature branch, when you are ready to modify a feature start by checking out its feature branch from the main repository and make your changes starting from that code. If you are modifying old code that does not have a feature branch, start from `master` and submit your changes to `master`; the admins will create a new branch for the feature if they accept your pull request.
 
 #The Main Branches
 There are three main branches.
