@@ -6,7 +6,7 @@ Our admins manage various logistical details about our mod. They have additional
 * **Deltasquid** Admin, Coding Lead
 * **Malthus** Admin, Writing Lead
 * **LamilLerran** Admin, GitHub Lead
-* **Mourn** Admin
+* **Mourn** Admin, Founder
 
 # Additional Roles
 We also have several roles for managing important components of mod development
