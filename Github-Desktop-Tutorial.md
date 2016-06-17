@@ -23,6 +23,9 @@ Once you are done with the tutorial, you will want to add our project's *reposit
 
 This will bring up a menu which asks you to choose a file location. I strongly recommend installing in .../Paradox Interactive/Stellaris/mod, as this will mean you can test your files without having to copy them anywhere. *WARNING:* If you already have a More_Events_Mod folder in this location, you will need to move it somewhere else before doing this step. This will copy the files from the GitHub project to this location. If you have made changes to the mod that are not yet reflected in the project (technically: on your fork of the project), then you will have to copy those changes from wherever you moved those files to back into the cloned repository you just made.
 
+##Checking Out a Branch to Edit
+Near the top left is a drop down menu in which you select which branch you want to work on. If you haven't changed this, it will probably be "master". If you are adding a new feature, this is correct. If you are modifying an existing feature, you should change this to the name of the feature branch you want to edit. (You can learn more about our project's branch structure [[here|Branch-Structure]].)
+
 ##Sync Changes
 To save changes in GitHub, you have to *commit* them. To commit them to your current branch, make sure you are on the "changes" tab (not the "history") tab. Then write a short summary of what you changed in "summary", optionally write a longer description of what you changed in "description", and click "Commit to [branchname]".
 
