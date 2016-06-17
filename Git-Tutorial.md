@@ -136,3 +136,6 @@ With this branch checked out, create your new branch:
     git merge yet-another-feature
 
 This will make the branch `my-test-branch` contain all the changes from `feature-1`, `feature-2`, and `yet-another-feature`.
+
+#Admins
+If you are an admin, or if you have push access to the main repository for any other reason, there are [[some additional commands|Git-Admin-Tutorial]] you may find helpful.
