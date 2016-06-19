@@ -2,6 +2,9 @@ _All of the below is subject to change and revision -- indeed, this is a new str
 
 Our project has a number of branches. We have three **main** branches, the special **submission** branch `master`, numerous **feature** branches, some **archival** branches, and some **miscellaneous** branches. The archival and miscellaneous branch types aren't important for most of us; the main branches are very important but won't be used directly by most users; and the submission and feature branches are important for just about everyone submitting code to Github.
 
+#Philosophy
+Each feature should have its own branch. Therefore, when you are changing an existing feature, please check out that feature's branch to make the changes and submit your pull request to that branch. When you are adding a new feature, the `master` branch is what you should check out to make the changes and is where you should submit your pull request.
+
 #The Submission Branch `master`
 The `master` branch is where brand new features are submitted. If your code creates a new feature, you should submit your pull request to this branch. If you are adding multiple features, please code them in separate branches and submit these branches through separate pull requests; this enables us to set up the feature branches properly. (See the feature branches section for what counts as a feature.)
 
