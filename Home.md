@@ -8,6 +8,7 @@ Welcome! This wiki documents a variety of important information for the More Eve
 * Looking for something to do? Take a look at [[Suggested Tasks|Suggested-Tasks]]!
 * Check what work is happening and marvel at what we've completed on the [[Feature Status|Features]] page.
 * The [[Idea List|Idea-List]] describes various ideas we have yet to implement.
+* The [[Current Changelog|current-changelog]] summarizes the features we've added to the `stable` and `beta` branches since their most recent releases.
 * If you need to coordinate with team members but don't know with whom, or if you want a decision by someone with authority, use the [[Team Leaders|Team-Leaders]] list to see who to contact.
 
 #Guides
