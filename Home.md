@@ -1,10 +1,13 @@
 Welcome! This wiki documents a variety of important information for the More Events Mod team.
 
+#How Do I...?
+* Not sure how to do something? The [[How Do I...?|how-do-i...?]] page will tell you how. Everything from using GitHub to reporting a bug to finding a way to contribute.
+
 #Status
 * Looking for something to do? Take a look at [[Suggested Tasks|Suggested-Tasks]]!
 * Check what work is happening and marvel at what we've completed on the [[Feature Status|Features]] page.
 * The [[Idea List|Idea-List]] describes various ideas we have yet to implement.
-* If you need to coordinate with team members but don't know with whom or if you want a decision by someone with authority, use the [[Team Leaders|Team-Leaders]] list to see who to contact.
+* If you need to coordinate with team members but don't know with whom, or if you want a decision by someone with authority, use the [[Team Leaders|Team-Leaders]] list to see who to contact.
 
 #Guides
 * If you are a beginner to both git and GitHub, I recommend [[getting started with GitHub Desktop|Github-Desktop-Tutorial]]. If you plan on using some of the advanced functionality of git, you may prefer to [[get started with git directly|Git-Tutorial]].
