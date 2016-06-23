@@ -4,6 +4,7 @@ Welcome! This wiki documents a variety of important information for the More Eve
 * Not sure how to do something? The [[How Do I...?|how-do-i...?]] page will tell you how. Everything from using GitHub to reporting a bug to finding a way to contribute.
 
 #Status
+* [[What we're doing|what-we're-doing]] says what various team members are working on. Keep us up to date on your work or check out what others are doing!
 * Looking for something to do? Take a look at [[Suggested Tasks|Suggested-Tasks]]!
 * Check what work is happening and marvel at what we've completed on the [[Feature Status|Features]] page.
 * The [[Idea List|Idea-List]] describes various ideas we have yet to implement.
