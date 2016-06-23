@@ -49,9 +49,9 @@ Tuttu has said he will begin French translation.
 A parasitic worm that takes control of the host's brain has infected the empire. How will the player deal with a threat that could be anyone?  
 _- By Mourn_
 #In Progress
-##Ellusive Carcosa
+##Elusive Carcosa
 A sequence that sends the player on a chase for mythical creature that probably doesn’t even exist… Only to learn about its true nature - an extradimensional “memetic” being that rewrites information about itself. We’ve made it as irritating as gas giant inhabitants in vanilla but there are pretty good rewards for people who can get through all the special projects and misleading information.  
-_- Writing by Briv, Coding by P_aul, Idea by P_aul_
+_- Writing by Briv, Coding by P_aul and LamilLerran, Idea by P_aul_
 ###Progress
 90% coding done, needs extensive testing, bugfixing, some stuff that should work isn’t atm
 ###Testing
