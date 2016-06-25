@@ -55,7 +55,9 @@ _- Writing by Briv, Coding by P_aul and LamilLerran, Idea by P_aul_
 ###Progress
 90% coding done, needs extensive testing, bugfixing, some stuff that should work isn’t atm
 ###Testing
-no one atm (not available on github yet)
+To test, run `event paul.10` from the console (you'll probably need to do this several times before the message box starting the main event starts; only 10% chance of success). You need at least 5 planets for the event to work properly.
+
+See also issue #66
 ##Ancient Robots
 <Will get a summary from Malthus>  
 _- Writing by Malthus, code by binaryFerret, based on an idea by Malthus_
