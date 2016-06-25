@@ -65,9 +65,9 @@ To test, run `event paul.10` from the console (you'll probably need to do this s
 See also issue [#66](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues/66)
 ##Ancient Robots
 <Will get a summary from Malthus>  
-_- Writing by Malthus, code by binaryFerret, based on an idea by Malthus_
+_- Writing by Malthus, code by asnys, idea by Malthus_
 ###Progress
-The idea and writing side of the project have been provided by Malthus. binaryFerret has only just taken on this event, and will update on progress once progress on scripting has been started.
+The idea and writing side of the project have been provided by Malthus. asnys has only just taken on this event, and will update on progress once progress on scripting has been started.
 ###Testing
 N/A as currently not available.
 ##Migratory Flock
