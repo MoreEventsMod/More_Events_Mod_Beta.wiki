@@ -49,15 +49,20 @@ Tuttu has said he will begin French translation.
 A parasitic worm that takes control of the host's brain has infected the empire. How will the player deal with a threat that could be anyone?  
 _- By Mourn_
 #In Progress
+##Enterprise of the Fallen
+Find something on a Tomb world. (Better description needed.)  
+_- Writing by Malthus, Coding by Tuttu, Idea by Mourn_
+###Testing
+On a Tomb world, run `add_anomaly ef_temp_category`
 ##Elusive Carcosa
 A sequence that sends the player on a chase for mythical creature that probably doesn’t even exist… Only to learn about its true nature - an extradimensional “memetic” being that rewrites information about itself. We’ve made it as irritating as gas giant inhabitants in vanilla but there are pretty good rewards for people who can get through all the special projects and misleading information.  
 _- Writing by Briv, Coding by P_aul and LamilLerran, Idea by P_aul_
 ###Progress
-90% coding done, needs extensive testing, bugfixing, some stuff that should work isn’t atm
+Needs extensive testing, bugfixing, some stuff that should work isn’t atm, a small amount of writing is still needed
 ###Testing
 To test, run `event paul.10` from the console (you'll probably need to do this several times before the message box starting the main event starts; only 10% chance of success). You need at least 5 planets for the event to work properly.
 
-See also issue #66
+See also issue [#66](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues/66)
 ##Ancient Robots
 <Will get a summary from Malthus>  
 _- Writing by Malthus, code by binaryFerret, based on an idea by Malthus_
