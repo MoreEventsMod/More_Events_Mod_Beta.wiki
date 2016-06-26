@@ -36,7 +36,7 @@ _- Writing by shockedsystem, code by asnys, ??? idea ???_
 An anomaly to find a crashed object on an asteroid.  
 _-Writing by shockedsystem, code by asnys, ??? idea ???_
 ###Branch
-**Feature Branch:** `crashed-object`
+**Feature Branch:** `crashed-obj`
 ##Science Convention
 TODO: description  
 _- By PossessedLemon, binaryferret, and Briv_
@@ -46,6 +46,8 @@ _By ShiroKitsune_
 ##Pilgrimage
 TODO: Describe  
 _- By Deltasquid, Tuttu, and Malthus_
+###Branch
+**Feature Branch:** `spiritualist-pilgrimage`
 #Localisations
 Note that, at least at the moment, we can pretty much always use more people translating.
 ##Spanish
