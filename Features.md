@@ -52,24 +52,30 @@ _- By Mourn_
 ##Enterprise of the Fallen
 Find something on a Tomb world. (Better description needed.)  
 _- Writing by Malthus, Coding by Tuttu, Idea by Mourn_
+###Branch
+**Feature Branch:** `enterprise-fallen`; **Also In:** `dev`
 ###Testing
-On a Tomb world, run `add_anomaly ef_temp_category`
+With a planet selected, run `add_anomaly ef_temp_category`
 ##Elusive Carcosa
 A sequence that sends the player on a chase for mythical creature that probably doesn’t even exist… Only to learn about its true nature - an extradimensional “memetic” being that rewrites information about itself. We’ve made it as irritating as gas giant inhabitants in vanilla but there are pretty good rewards for people who can get through all the special projects and misleading information.  
 _- Writing by Briv, Coding by P_aul and LamilLerran, Idea by P_aul_
 ###Progress
-Needs extensive testing, bugfixing, some stuff that should work isn’t atm, a small amount of writing is still needed
+Needs testing, bugfixing, and a small amount of writing is still needed.
+###Branch
+**Feature Branch:** `elusive-carcosa`; **Also In:** `dev`
 ###Testing
 To test, run `event paul.10` from the console (you'll probably need to do this several times before the message box starting the main event starts; only 10% chance of success). You need at least 5 planets for the event to work properly.
 
 See also issue [#66](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues/66)
 ##Ancient Robots
 <Will get a summary from Malthus>  
-_- Writing by Malthus, code by asnys, idea by Malthus_
+_- Writing by Malthus, code by asnys, Additional Coder Needed!, idea by Malthus_
 ###Progress
-The idea and writing side of the project have been provided by Malthus. asnys has only just taken on this event, and will update on progress once progress on scripting has been started.
+The idea and writing side of the project have been provided by Malthus. asnys has coded about 2/3 of the event; an additional coder is need -- see issue [#79](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues/79).
+###Branch
+**Feature Branch:** `ancient-robots`
 ###Testing
-N/A as currently not available.
+Run `event ancient_robots.0` in the console.
 ##Migratory Flock
 Additional information needed  
 _-By Sorta_
@@ -78,6 +84,8 @@ You discover that your species was partially uplifted by a fallen empire back in
 _- By Writing Not Yet Claimed!, code by LamilLerran, based on an idea by [Frogshackle](http://steamcommunity.com/workshop/filedetails/discussion/690089574/357286663692373059/?ctp=2#c357287304429563593)_
 ###Progress
 The initiating event is coded, but much work on the followups is still needed.
+###Branch
+**Feature Branch:** `lost-protege`
 ###Testing
 No testing beyond "test code as you write it" has been done (or is appropriate yet).
 ##[[Tomb World Observation Post|anomaly:-tomb-world-observation-post]]
