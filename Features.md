@@ -49,7 +49,7 @@ _By ShiroKitsune_
 TODO: Describe  
 _- By Deltasquid, Tuttu, and Malthus_
 ###Branch
-**Feature Branch:** `spiritualist-pilgrimage`; **Also In:** `stable`, `beta`, `dev`
+**Feature Branch:** `spiritualist-pilgrimage`; **Also In:** `dev`
 #Localisations
 Note that, at least at the moment, we can pretty much always use more people translating.
 ##Spanish
