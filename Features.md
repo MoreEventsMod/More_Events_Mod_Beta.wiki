@@ -7,13 +7,15 @@ A ship that traveled to hell and back.
 _- By Malthus/Elimdur and Mourn_  
 _An [event flowchart](https://drive.google.com/file/d/0BwDuqTBhjNwxQU5NczJ2OWczTkk/view?usp=sharing) is available for this event_
 ###Branch
-**Feature Branch:** `demonship`
+**Feature Branch:** `demonship`; **Also In:** `stable`, `beta`, `dev`
 ##Star Survey
 Our scientists study different star types.  
 _- By P_aul, Infel, and Malthus/Elimdur_
 ##Diplomacy Events
 2 about deciding your trading stance towards your merchant neighbours, one about your citizens reacting to hegemonic imperialists on their doorstep, and one about foreign musicians wanting to break through in your country. (TODO: Separate these into multiple entries)  
 _- By Deltasquid and Elimdur/Malthus_
+###Branch
+**Feature Branch:** `heg-imp` (for hegemonic imperialists); **Also In:** `stable`, `beta`, `dev`
 ##Dimensional Rift
 A science lab that took heavy damage while researching FTL.  
 _- Writing by Lionheart and code by LamilLerran_
@@ -21,22 +23,22 @@ _- Writing by Lionheart and code by LamilLerran_
 A star visible from homeworld is now a blackhole.  
 _- Writing by Infel and code by LamilLerran_
 ###Branch
-**Feature Branch:** `deadstaranomaly`
+**Feature Branch:** `deadstaranomaly`; **Also In:** `stable`, `beta`, `dev`
 ##Lost Zoo
 A self-sustaining underground zoo beneath ruins.  
 _- Writing by shockedsystem and code by LamilLerran_
 ###Branch
-**Feature Branch:** `lostzoo`
+**Feature Branch:** `lostzoo`; **Also In:** `stable`, `beta`, `dev`
 ##Asteroid Weapon
 An anomaly to find a weaponized asteroid.  
 _- Writing by shockedsystem, code by asnys, ??? idea ???_
 ###Branch
-**Feature Branch:** `asnys-asteroids`
+**Feature Branch:** `asnys-asteroids`; **Also In:** `stable`, `beta`, `dev`
 ##Crashed Object
 An anomaly to find a crashed object on an asteroid.  
 _-Writing by shockedsystem, code by asnys, ??? idea ???_
 ###Branch
-**Feature Branch:** `crashed-obj`
+**Feature Branch:** `crashed-obj`; **Also In:** `stable`, `beta`, `dev`
 ##Science Convention
 TODO: description  
 _- By PossessedLemon, binaryferret, and Briv_
@@ -47,7 +49,7 @@ _By ShiroKitsune_
 TODO: Describe  
 _- By Deltasquid, Tuttu, and Malthus_
 ###Branch
-**Feature Branch:** `spiritualist-pilgrimage`
+**Feature Branch:** `spiritualist-pilgrimage`; **Also In:** `stable`, `beta`, `dev`
 #Localisations
 Note that, at least at the moment, we can pretty much always use more people translating.
 ##Spanish
