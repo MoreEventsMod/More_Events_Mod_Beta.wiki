@@ -6,6 +6,8 @@ _- By deezee and ShiroKitsune_
 A ship that traveled to hell and back.  
 _- By Malthus/Elimdur and Mourn_  
 _An [event flowchart](https://drive.google.com/file/d/0BwDuqTBhjNwxQU5NczJ2OWczTkk/view?usp=sharing) is available for this event_
+###Branch
+**Feature Branch:** `demonship`
 ##Star Survey
 Our scientists study different star types.  
 _- By P_aul, Infel, and Malthus/Elimdur_
@@ -18,15 +20,23 @@ _- Writing by Lionheart and code by LamilLerran_
 ##Dead Star
 A star visible from homeworld is now a blackhole.  
 _- Writing by Infel and code by LamilLerran_
+###Branch
+**Feature Branch:** `deadstaranomaly`
 ##Lost Zoo
 A self-sustaining underground zoo beneath ruins.  
 _- Writing by shockedsystem and code by LamilLerran_
+###Branch
+**Feature Branch:** `lostzoo`
 ##Asteroid Weapon
 An anomaly to find a weaponized asteroid.  
 _- Writing by shockedsystem, code by asnys, ??? idea ???_
+###Branch
+**Feature Branch:** `asnys-asteroids`
 ##Crashed Object
 An anomaly to find a crashed object on an asteroid.  
 _-Writing by shockedsystem, code by asnys, ??? idea ???_
+###Branch
+**Feature Branch:** `crashed-object`
 ##Science Convention
 TODO: description  
 _- By PossessedLemon, binaryferret, and Briv_
@@ -48,6 +58,8 @@ Tuttu has said he will begin French translation.
 ##Ephialtes Worm Crisis
 A parasitic worm that takes control of the host's brain has infected the empire. How will the player deal with a threat that could be anyone?  
 _- By Mourn_
+###Branch
+**Feature Branch:** `brainworm-dev`
 #In Progress
 ##Enterprise of the Fallen
 Find something on a Tomb world. (Better description needed.)  
