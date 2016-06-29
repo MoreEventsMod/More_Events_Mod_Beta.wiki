@@ -1,4 +1,4 @@
-This is a tutorial for using git to contribute to the More Events Mod. If you prefer to use the command line, want a more streamlined workflow, or are interested in a significantly larger repertoire of features than is available through GitHub Desktop, then directly using git is for you.
+This is a tutorial for using git to contribute to the More Events Mod; it's one of the two ways to submit work to our mod. If you prefer to use the command line, want a more streamlined workflow, or are interested in a significantly larger repertoire of features than is available through GitHub Desktop, then directly using git is for you.
 
 Also note that git is the original program github was designed to work with. It has a much fuller feature set and it is much easier to find help through google searches (or talking to other team members) for any problems you encounter.
 
