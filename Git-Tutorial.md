@@ -7,6 +7,8 @@ This is a rather minimal introduction, intended to get you the basics to use git
 #GitHub Account
 If you do not already have a GitHub account, create one at https://github.com/join. Once you have an account, you should create a fork of the main project by going to https://github.com/MoreEventsMod/More_Events_Mod_Beta while logged in and clicking the "Fork" button at the top right.
 
+Once you have a GitHub account set up, you may want to try the GitHub tutorial, which will get you started in git as well: https://guides.github.com/activities/hello-world/
+
 #Installation
 If you previously used GitHub Desktop, then git is already installed. Otherwise, download and install git. If you need them, instructions are available [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
