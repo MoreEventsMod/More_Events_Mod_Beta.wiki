@@ -2,7 +2,7 @@ This page is still under construction. If you have a question, ask in Discord ch
 
 If there's something you want to know how to do and this page doesn't help you, ask in Discord! (Also, tell us that this page doesn't address it so someone can fix that ;).)
 
-##Contents
+#Questions
 ###Bugs
 * How do I report a bug?
 * How do I fix a bug?
