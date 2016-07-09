@@ -48,8 +48,36 @@ Go to the [issues tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta
 You can check the [idea label]() in the issue tracker, which has many suggested ideas. You might also ask for ideas in Discord or check the forum or steam discussion threads for ideas.
 
 ###How do I make a new event?
+
 ###How do I find a collaborator for an event?
 You are most likely to find a collaborator by asking in Discord! You can also add an issue to [the tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues) labeled with the appropriate role (i.e. "needs writer" if you want to work with a writer) and with any other appropriate labels.
 ###How do I test an event?
 If you are not the event's coder, ask them in Discord chat how to test their event by @ messaging them (by typing @[their name]) or private messaging them. If you are the coder, the console commands `event [event-id]` and `add_anomaly [anomaly-category]` are helpful. You may need to have an object corresponding to the starting scope selected for this to work properly (i.e. you can only use `add_anomaly` when you have a planet selected).
 ###How do I add an event to the mod?
+
+##Finding Something to Do
+###How do I find something to work on?
+
+###How do I tell people what I'm working on?
+
+##Translation
+###How do I translate this mod?
+
+###How do I add my translation to the mod?
+
+##GitHub
+###How do I download the mod to work on?
+
+###How do I set up a GitHub account?
+
+###How do I set up git?
+
+###How do I determine which branch to check out?
+
+###How do I check out a branch?
+
+###How do I save changes in git?
+
+###How do I upload my work?
+
+###How do I merge my work into `dev`?
