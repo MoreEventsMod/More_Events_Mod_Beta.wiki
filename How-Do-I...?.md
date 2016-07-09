@@ -43,3 +43,13 @@ Go to the [issues tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta
 First, [[check out the appropriate branch|TODO]] (probably the feature branch). Make whatever changes need to be made, and then [[commit|TODO]] them. Finally, [[upload your work|TODO]] and if it's ready to be tested then [[merge it into `dev`|TODO]].
 ###How do I see what bugs need to be fixed?
 Go to the [issues tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues), click on "Labels" (near the search bar), and click "bug". The only issues shown will be those labeled as bugs. Alternatively, [go straight to the bug label](https://github.com/MoreEventsMod/More_Events_Mod_Beta/labels/bug).
+##New Events
+###How do I get an idea for a new event?
+You can check the [idea label]() in the issue tracker, which has many suggested ideas. You might also ask for ideas in Discord or check the forum or steam discussion threads for ideas.
+
+###How do I make a new event?
+###How do I find a collaborator for an event?
+You are most likely to find a collaborator by asking in Discord! You can also add an issue to [the tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues) labeled with the appropriate role (i.e. "needs writer" if you want to work with a writer) and with any other appropriate labels.
+###How do I test an event?
+If you are not the event's coder, ask them in Discord chat how to test their event by @ messaging them (by typing @[their name]) or private messaging them. If you are the coder, the console commands `event [event-id]` and `add_anomaly [anomaly-category]` are helpful. You may need to have an object corresponding to the starting scope selected for this to work properly (i.e. you can only use `add_anomaly` when you have a planet selected).
+###How do I add an event to the mod?
