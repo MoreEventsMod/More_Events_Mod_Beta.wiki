@@ -1,4 +1,4 @@
-### Additions
+### New Events
 * 5 new anomalies
 * 1 new midgame event (a pretty long one!)
 
@@ -13,10 +13,6 @@
 * Added name coloring for easy readability
 * Removed inaccessible deprecated code cluttering our files
 * Removed information policy/events
-
-### New events
-* Two new exploration events added
-* One new diplomacy event added
 
 ### THIS PART WILL BE IN THE SPOILER
 * **Poisoned World** --  An exploration of a planet with a toxic atmosphere has discovered signs of civilization. - _By shockedsystem and LamilLerran_
