@@ -26,7 +26,7 @@
 * **Enterprise of the Fallen** -- Our scientists have found an old library and they want to explore it. - _By Talanic, Tuttu, and Malthus_
 * **Crashed Object** - Remains of a large object scattered on an asteroid's surface have been detected. - _By asnys and shockedsystem_
 * **Asteroid Structure Network** - Our science ship has detected a strange structures' network on the surface of an asteroid. - _By asnys and shockedsystem_
-* **Viral Engine** -- A bizarre virus infecting our people appears to be acting with intelligence.  _By LamilLerran and shockedsystem_
+* **Viral Engine** -- A bizarre virus infecting our people appears to be acting with intelligence. - _By LamilLerran and shockedsystem_
 
 #Beta
 Nothing yet!
