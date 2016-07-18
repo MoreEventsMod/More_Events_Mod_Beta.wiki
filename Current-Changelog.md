@@ -1,7 +1,7 @@
 #Stable
 ### New Events
-* 6 new anomalies
-* 1 new midgame event (a pretty long one!)
+* 5 new anomalies
+* 2 new midgame event (a pretty long one!)
 
 ### Star Survey
 * Fixed bug with conflicting rewards which could occur in crowded starts
