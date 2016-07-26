@@ -61,6 +61,15 @@ There are more details in the [[testing tutorial|testing-tutorial]].
 Coders requesting testing in the issue tracker are strongly encouraged to include instructions for testing their work in the issue description.
 ###How do I add an event to the mod?
 
+###What branch should I add my event to?
+If your event is still in progress, you should make a new branch from `master` named for your event (so e.g. the `enterprise-fallen` branch contains files like `events/mem_enterprise_fallen.txt`). Branches use hyphens rather than underscores.
+
+If your event is complete and has been tested by you, and is ready to be tested by the team prior to release, you should add it to the `dev` branch, generally by merging in the feature branch. All mod collaborators have permission to write to the `dev` branch.
+
+Once an event is sufficiently tested for release, it will be merged into the `stable` or `beta` branch (as appropriate) for release. Only admins can write to these branches.
+
+See the [[branch structure|branch-structure]] page for more details
+
 ##Finding Something to Do
 ###How do I find something to work on?
 The [[Suggested Tasks|Suggested-Tasks]] page describes several ways to find useful tasks. You can also ask in Discord chat!
