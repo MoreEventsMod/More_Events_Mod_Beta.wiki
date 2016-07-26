@@ -5,15 +5,11 @@ Our project has a number of branches. We have three **main** branches, the speci
 #Philosophy
 Incomplete features should have their own branch. Features that will be ready for release if they are successfully tested by the team should be merged into the `dev` branch. Admins will merge features that have completed pre-release testing into `beta` or `stable` as appropriate. The `master` branch is kept at code that we are reasonably confident will stay in the mod in the next release, which generally means a few commits after the most recent release.
 
-#The Submission Branch `master`
-The `master` branch is where brand new features are submitted. If your code creates a new feature, you should submit your pull request to this branch. If you are adding multiple features, please code them in separate branches and submit these branches through separate pull requests; this enables us to set up the feature branches properly. (See the feature branches section for what counts as a feature.)
-
-Since new features are to be submitted to `master`, when you are ready to code a new feature start by checking out the current `master` branch from the main repository and make your additions from this code.
+#The Base Branch `master`
+The `master` branch is what you start with when adding brand new features. If your code creates a new feature, you should create a new branch from this branch while working on them. If you are adding multiple features, please code them in separate branches and submit these branches through separate pull requests or merge them into `dev` separately; this makes it easier to merge features that have finished testing without merging insufficiently tested features.
 
 #The Feature Branches
-Each feature has its own branch (except features that were introduced before this branch structure). Changes to existing features should be submitted to the appropriate feature branch. A "feature" should be something like an event chain or an anomaly -- a unit of code that you can't split into sub-parts without breaking it and which is (mostly) independent of other code. 
-
-Since changes to features are to be submitted to the appropriate feature branch, when you are ready to modify a feature start by checking out its feature branch from the main repository and make your changes starting from that code. If you are modifying old code that does not have a feature branch, start from `master` and submit your changes to `master`; the admins will create a new branch for the feature if they accept your pull request.
+Features should have their own branches until they are completed. Once complete, we usually don't bother keeping their branches up to date, and any small changes are made directly to `dev`. More complicated changes (of more than 3 or 4 commits) are made to the feature branch and then merged into `dev` when complete.
 
 #The Main Branches
 There are three main branches.
@@ -22,9 +18,9 @@ The `stable` branch contains the code we plan on releasing as our next "stable" 
 
 The `beta` branch contains the code we plan on releasing as our next "beta" version of the mod on the Paradox forums. It should contain code that is ready to go live for beta testing by forum users of our mod.
 
-The `dev` branch contains the code we plan on testing in our developers' games. If the code is ready to show up in multiplayer games we play with each other it should go in this branch.
+The `dev` branch contains the code we plan on testing in our developers' games. If the code is ready to show up in multiplayer games we play with each other it should go in this branch, as should code that is ready to go into the games our testers play.
 
-Pull requests should not be directly submitted to these branches; they should either be submitted to the appropriate feature branch, or to the `master` branch if an appropriate feature branch does not yet exist. (It is preferable to create a new branch from `master` rather than submitting a pull request to `master` if you want a new branch.)
+Pull requests should submitted to either the `dev` branch or an appropriate feature branch. (It is preferable to create a new branch from `master` rather than submitting a pull request to `master` if you want a new branch.)
 
 #The Archival Branches
 The archival branches mark which code we have previously released, e.g. `v1.4.1` is an archival branch. These branches should not be changed. Some of these are maintained as tags rather than branches.
