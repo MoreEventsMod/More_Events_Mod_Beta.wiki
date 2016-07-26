@@ -43,7 +43,7 @@ First, [[check out the appropriate branch|TODO]] (probably the feature branch). 
 Go to the [issues tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues), click on "Labels" (near the search bar), and click "bug". The only issues shown will be those labeled as bugs. Alternatively, [go straight to the bug label](https://github.com/MoreEventsMod/More_Events_Mod_Beta/labels/bug).
 ##New Events
 ###How do I get an idea for a new event?
-You can check the [idea label]() in the issue tracker, which has many suggested ideas. You might also ask for ideas in Discord or check the forum or steam discussion threads for ideas.
+You can check the [idea label](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aidea%20) in the issue tracker, which has many suggested ideas. You might also ask for ideas in Discord or check the forum or steam discussion threads for ideas.
 
 ###How do I make a new event?
 
