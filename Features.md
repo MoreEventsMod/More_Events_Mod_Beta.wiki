@@ -1,3 +1,5 @@
+_Unfortunately, this page is not always kept up to date. While it can be useful for details about features, look at the changelogs for a more comprehensive list of features._
+
 # Completed
 ##Black Hole
 Science ship detects strange readings from a black hole, what could they be?  
