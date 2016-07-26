@@ -1,4 +1,4 @@
-_These are changes that have been made to the current `stable` and `beta` branches that do not appear in any release. If you want to see a changelog for a release, look in the archived changelogs linked at the bottom._
+_These are changes that have been made to the current _`stable`_ and _`beta`_ branches that do not appear in any release. If you want to see a changelog for a release, look in the archived changelogs linked at the bottom._
 
 #Stable
 Nothing yet!
