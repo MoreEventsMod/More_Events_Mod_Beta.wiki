@@ -1,5 +1,3 @@
-_All of the below is subject to change and revision -- indeed, this is a new structure, and your input is very much appreciated._
-
 Our project has a number of branches. We have three **main** branches, the special **submission** branch `master`, numerous **feature** branches, some **archival** branches, and some **miscellaneous** branches. The archival and miscellaneous branch types aren't important for most of us; the main branches are very important but won't be used directly by most users; and the submission and feature branches are important for just about everyone submitting code to Github.
 
 #Philosophy
