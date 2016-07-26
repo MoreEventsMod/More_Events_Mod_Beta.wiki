@@ -11,6 +11,7 @@ If there's something you want to know how to do and this page doesn't help you, 
 ###New Events
 * How do I get an idea for a new event?
 * How do I make a new event?
+* How do I name my event?
 * How do I find a collaborator for an event?
 * How do I test an event?
 * How do I add an event to the mod?
@@ -46,6 +47,9 @@ Go to the [issues tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta
 You can check the [idea label](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aidea%20) in the issue tracker, which has many suggested ideas. You might also ask for ideas in Discord or check the forum or steam discussion threads for ideas.
 
 ###How do I make a new event?
+
+###How do I name my event?
+We have a [[style guide|style-guide]] for naming files, events, flags, etc in our mod.
 
 ###How do I find a collaborator for an event?
 You are most likely to find a collaborator by asking in Discord! You can also add an issue to [the tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues) and [label it with the appropriate role](https://github.com/MoreEventsMod/More_Events_Mod_Beta/wiki/Issue-Tracker-Tutorial#role-labels) (i.e. "needs writer" if you want to work with a writer) and with any other appropriate labels.
