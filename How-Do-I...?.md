@@ -68,6 +68,7 @@ The recommended approach is to [assign yourself](https://github.com/MoreEventsMo
 ###How do I add my translation to the mod?
 
 ##GitHub
+_The [[getting started with git|git-tutorial]] tutorial is a good guide to working with GitHub, especially if you are ok with using the command line._
 ###How do I download the mod to work on?
 
 ###How do I set up a GitHub account?
