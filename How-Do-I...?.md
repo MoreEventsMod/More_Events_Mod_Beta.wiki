@@ -60,6 +60,7 @@ Coders requesting testing in the issue tracker are strongly encouraged to includ
 The [[Suggested Tasks|Suggested-Tasks]] page describes several ways to find useful tasks. You can also ask in Discord chat!
 
 ###How do I tell people what I'm working on?
+The recommended approach is to [assign yourself](https://github.com/MoreEventsMod/More_Events_Mod_Beta/wiki/Issue-Tracker-Tutorial#assigning-yourself-to-an-issue) to the issue in the [issue tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues). If the issue isn't listed in the tracker, add it! If you need to actively tell someone what you're doing, rather than passively allowing people to check what you're doing, tell them in Discord chat.
 
 ##Translation
 ###How do I translate this mod?
