@@ -48,13 +48,16 @@ You can check the [idea label](https://github.com/MoreEventsMod/More_Events_Mod_
 ###How do I make a new event?
 
 ###How do I find a collaborator for an event?
-You are most likely to find a collaborator by asking in Discord! You can also add an issue to [the tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues) labeled with the appropriate role (i.e. "needs writer" if you want to work with a writer) and with any other appropriate labels.
+You are most likely to find a collaborator by asking in Discord! You can also add an issue to [the tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues) and [label it with the appropriate role](https://github.com/MoreEventsMod/More_Events_Mod_Beta/wiki/Issue-Tracker-Tutorial#role-labels) (i.e. "needs writer" if you want to work with a writer) and with any other appropriate labels.
 ###How do I test an event?
 If you are not the event's coder, ask them in Discord chat how to test their event by @ messaging them (by typing @[their name]) or private messaging them. If you are the coder, the console commands `event [event-id]` and `add_anomaly [anomaly-category]` are helpful. You may need to have an object corresponding to the starting scope selected for this to work properly (i.e. you can only use `add_anomaly` when you have a planet selected).
+
+Coders requesting testing in the issue tracker are strongly encouraged to include instructions for testing their work in the issue description.
 ###How do I add an event to the mod?
 
 ##Finding Something to Do
 ###How do I find something to work on?
+The [[Suggested Tasks|Suggested-Tasks]] page describes several ways to find useful tasks. You can also ask in Discord chat!
 
 ###How do I tell people what I'm working on?
 
