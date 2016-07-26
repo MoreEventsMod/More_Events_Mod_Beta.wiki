@@ -13,3 +13,6 @@ If the issue needs the attention of translators, you may find the language label
 
 ##Filtering issues
 The issue tracker has a search bar. You can use this for traditional searches, but you can also use it to filter issues. This can be useful to search for issues of a type that interest you. For example, to see a list of all open issues that require a coder and are not ideas, search `is:issue is:open label:"needs coder" -label:idea`. GitHub has [instructions and examples for filtering issues](https://help.github.com/articles/searching-issues/).
+
+##Using Milestones
+Our project has several milestones that help us keep track of when we hope to finish each issue. In particular, the "Next Beta" and "Next Stable" milestones are helpful for checking whether we've finished everything we want to before a release. The "Long Term" milestone indicates that an issue is not urgent. The "Recurring" milestone is rarely used; it indicates that an issue will need to be addressed _every time_ we make a release.
