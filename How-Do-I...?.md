@@ -52,6 +52,8 @@ You are most likely to find a collaborator by asking in Discord! You can also ad
 ###How do I test an event?
 If you are not the event's coder, ask them in Discord chat how to test their event by @ messaging them (by typing @[their name]) or private messaging them. If you are the coder, the console commands `event [event-id]` and `add_anomaly [anomaly-category]` are helpful. You may need to have an object corresponding to the starting scope selected for this to work properly (i.e. you can only use `add_anomaly` when you have a planet selected).
 
+There are more details in the [[testing tutorial|testing-tutorial]].
+
 Coders requesting testing in the issue tracker are strongly encouraged to include instructions for testing their work in the issue description.
 ###How do I add an event to the mod?
 
