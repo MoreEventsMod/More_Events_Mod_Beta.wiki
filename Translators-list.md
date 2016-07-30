@@ -12,8 +12,8 @@ Here's a list of every translators that have worked on the mod.
 
 # **Spanish**
 * KaoruS*
-* Blue_Link13
-* tijuanagolds
+* Blue_Link13*
+* tijuanagolds*
 
 # **French**
 * Deytron
