@@ -21,7 +21,8 @@ Version 1.5 (2016-08-02)
 
 - Science Convention now occurs in AI empires as well. They may invite you to their conventions, along with various other improvements.
 - Added missing tooltips to Viral Engine 
-- Corrected typos in French and German translations
+- Corrected typos in French and Polish translations and added translations for new events
+- Extended and improved German translation
 - General fixes and improvements to existing events/anomalies
 
 ##Longform (goes in spoiler block)
