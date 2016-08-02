@@ -2,12 +2,13 @@ More Events Mod
 -----------------------
 Changelog 
 -----------------------
-Version 1.5 (02.08.2016)
+Version 1.5 (2016-08-02)
 -----------------------
-
+##Additions
 - Added Asteroid Computer anomaly
 - Added Asteroid Derelict Structure anomaly 
 - Added Catacombs anomaly
+- Added Ex-Planet event
 - Added Giant Tank anomaly
 - Added Ancient Signal anomaly
 - Added Precursor Amendment event
@@ -15,12 +16,22 @@ Version 1.5 (02.08.2016)
 - Added Starship Graveyard event
 - Added We Are Gods event
 - Added several mid game orientated events
-- Expand Science Convention event
 
------------------------
-Fixes 
------------------------
+##Improvements and Fixes 
 
+- Science Convention now occurs in AI empires as well. They may invite you to their conventions, along with various other improvements.
 - Added missing tooltips to Viral Engine 
 - Corrected typos in French and German translations
 - General fixes and improvements to existing events/anomalies
+
+##Longform (goes in spoiler block)
+* **Asteroid Computer** -- [Description TODO] -_By Traditum, shockedsystem, and asnys_
+* **Asteroid Derelict Structure** -- [Description TODO] -_By nCrazed, Hoeya, and LamilLerran_
+* **Catacombs** -- [Description TODO] -_By Hoeya and LamilLerran_
+* **Ex-Planet** -- [Description TODO] -_By asnys, [TODO More?]_
+* **Giant Tank** -- [Description TODO] -_By Malthus and asnys_
+* **Ancient Signal** -- Scanners are picking up a strange signal from the dense jungle. -_By mbetts_
+* **Precursor Amendment** -- Archaeological teams may now find precursor ruins on settled planets and within owned space. -_By Malthus and LamilLerran_
+* **Rock Brain** -- [Description TODO] -_By asnys, [TODO More?]_
+* **Starship Graveyard** -- [Description TODO] -_By asnys, [TODO More?]_
+* **We Are Gods** -- Aggressive research on the natives seems to have led to surprising results -_By Maria and mbetts_
