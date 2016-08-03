@@ -26,7 +26,7 @@ Version 1.5 (2016-08-03)
 
 ##Longform (goes in spoiler block)
 * **Asteroid Computer** -- A giant artificial brain thinking about existence itself -_By Traditum, shockedsystem, and asnys_
-* **Asteroid Derelict Structure** -- [Description TODO] -_By nCrazed, Hoeya, and LamilLerran_
+* **Asteroid Derelict Structure** -- Strange structures litter the surface of an asteroid -_By nCrazed, Hoeya, and LamilLerran_
 * **Catacombs** -- Sensors reveal the presence of ruins hidden below the surface. Hopefully they are well-preserved. -_By Hoeya and LamilLerran_
 * **Ex-Planet** -- Your mining station exploiting the shattered remains of a planet uncovers an unusual deposit. -_By asnys_
 * **Ancient Signal** -- Scanners are picking up a strange signal from the dense jungle. -_By mbetts_
