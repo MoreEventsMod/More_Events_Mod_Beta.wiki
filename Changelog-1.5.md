@@ -29,7 +29,6 @@ Version 1.5 (2016-08-02)
 * **Asteroid Derelict Structure** -- [Description TODO] -_By nCrazed, Hoeya, and LamilLerran_
 * **Catacombs** -- Sensors reveal the presence of ruins hidden below the surface. Hopefully they are well-preserved. -_By Hoeya and LamilLerran_
 * **Ex-Planet** -- Your mining station exploiting the shattered remains of a planet uncovers an unusual deposit. -_By asnys_
-* **Giant Tank** -- A leftover of a civilization that knew only war -_By Malthus and asnys_
 * **Ancient Signal** -- Scanners are picking up a strange signal from the dense jungle. -_By mbetts_
 * **Precursor Amendment** -- Archaeological teams may now find precursor ruins on settled planets and within owned space. -_By Malthus and LamilLerran_
 * **Rock Brain** -- Your research station observing the strange asteroidial intelligence realizes it has discovered your existence. -_By asnys_
