@@ -9,7 +9,6 @@ Version 1.5 (2016-08-02)
 - Added Asteroid Derelict Structure anomaly 
 - Added Catacombs anomaly
 - Added Ex-Planet event
-- Added Giant Tank anomaly
 - Added Ancient Signal anomaly
 - Added Precursor Amendment event
 - Added Rock Brain event
