@@ -2,7 +2,7 @@ More Events Mod
 -----------------------
 Changelog 
 -----------------------
-Version 1.5 (2016-08-02)
+Version 1.5 (2016-08-03)
 -----------------------
 ##Additions
 - Added Asteroid Computer anomaly
