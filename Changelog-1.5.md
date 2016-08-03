@@ -25,7 +25,7 @@ Version 1.5 (2016-08-03)
 - General fixes and improvements to existing events/anomalies
 
 ##Longform (goes in spoiler block)
-* **Asteroid Computer** -- [Description TODO] -_By Traditum, shockedsystem, and asnys_
+* **Asteroid Computer** -- A giant artificial brain thinking about existence itself -_By Traditum, shockedsystem, and asnys_
 * **Asteroid Derelict Structure** -- [Description TODO] -_By nCrazed, Hoeya, and LamilLerran_
 * **Catacombs** -- Sensors reveal the presence of ruins hidden below the surface. Hopefully they are well-preserved. -_By Hoeya and LamilLerran_
 * **Ex-Planet** -- Your mining station exploiting the shattered remains of a planet uncovers an unusual deposit. -_By asnys_
