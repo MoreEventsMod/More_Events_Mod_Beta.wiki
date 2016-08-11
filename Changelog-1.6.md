@@ -8,6 +8,7 @@ Version 1.6 (#########)
 ##Additions
 
 - Added Giant Tank anomaly
+- Added Matrix anomaly (still in its own branch. Needs merging into dev when everything has been tested by a second and third tester)
 
 ##Improvements and Fixes 
 
@@ -15,3 +16,4 @@ Version 1.6 (#########)
 ##Longform (goes in spoiler block)
 
 * **Giant Tank** -- A leftover of a civilization that knew only war -_By Malthus and asnys_
+* **Matrix**  -- A neural network complex is the only thing that is left of this civilization -_By Malthus
