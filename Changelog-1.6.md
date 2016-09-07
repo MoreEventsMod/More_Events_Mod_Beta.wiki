@@ -9,10 +9,11 @@ Version 1.6 (#########)
 
 - Added Duel Ritual Event
 - Added Giant Tank Anomaly
-- Added Matrix Anomaly (still in its own branch. Needs merging into dev when everything has been tested by a second and third tester) # Uses building art made by _**drksdr**_
+- Added Matrix Anomaly # Uses building art made by _**drksdr**_
 
 ##Improvements and Fixes 
-
+- fixed hidden Tundra anomaly (anomaly category was bugged and anomaly succes was not connected to the correct event)
+- precursor amendment now only spawns events for human players
 
 ##Longform (goes in spoiler block)
 
