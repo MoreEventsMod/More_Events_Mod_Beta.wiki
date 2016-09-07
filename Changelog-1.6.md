@@ -9,7 +9,7 @@ Version 1.6 (#########)
 
 - Added Duel Ritual Event
 - Added Giant Tank Anomaly
-- Added Matrix Anomaly (still in its own branch. Needs merging into dev when everything has been tested by a second and third tester)
+- Added Matrix Anomaly (still in its own branch. Needs merging into dev when everything has been tested by a second and third tester) # Uses building art made by _**drksdr**_
 
 ##Improvements and Fixes 
 
