@@ -16,8 +16,9 @@ Version 1.6 (#########)
 - Added Gaia Troubles Event
 
 ##Improvements and Fixes 
-- fixed hidden Tundra anomaly (anomaly category was bugged and anomaly succes was not connected to the correct event)
-- precursor amendment now only spawns events for human players
+- Fixed hidden Tundra anomaly (anomaly category was bugged and anomaly success was not connected to the correct event)
+- Precursor amendment now only spawns events for human players
+- Fixed issue with We Are Gods event repeatedly happening, the event should now only fire once
 
 ##Longform (goes in spoiler block)
 
@@ -27,4 +28,4 @@ Version 1.6 (#########)
 * **Shapes under Ice** -- _By ForeMole and Lamilleran_
 * **Living Asteroids** -- _By ForeMole and Malthus_
 * **Molten Core** -- _By _
-* **Gaia Troubles** -- _By mbetts_
+* **Gaia Troubles** -- An artifact is found on a Gaia world, how will you deal with it? _By mbetts_
