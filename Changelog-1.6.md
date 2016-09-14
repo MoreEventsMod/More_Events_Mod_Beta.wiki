@@ -25,7 +25,7 @@ Version 1.6 (#########)
 * **Duel Ritual** -- Representatives of a subjugated primitive civilisation offer a way to to cease hostilities. -_By Drew_eire and Malthus_
 * **Giant Tank** -- A leftover of a civilization that knew only war -_By Malthus and asnys_
 * **Matrix**  -- A neural network complex is the only thing that is left of this civilisation -_By Malthus_
-* **Shapes under Ice** -- _By ForeMole and Lamilleran_
-* **Living Asteroids** -- _By ForeMole and Malthus_
-* **Molten Core** -- _By _
-* **Gaia Troubles** -- An artifact is found on a Gaia world, how will you deal with it? _By mbetts_
+* **Shapes under Ice** -- _-By ForeMole and Lamilleran_
+* **Living Asteroids** -- _-By ForeMole and Malthus_
+* **Molten Core** -- _-By _
+* **Gaia Troubles** -- An artifact is found on a Gaia world, how will you deal with it? _-By mbetts_
