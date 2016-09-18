@@ -5,7 +5,8 @@ Here's a list of every translators that have worked on the mod.
 ***
 
 # **German** 
-* Codename Veers
+* regentkoerper
+* Codename Veers*
 * EpicalCookie*
 * Noobier*
 * skysyk*
