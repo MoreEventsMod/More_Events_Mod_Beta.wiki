@@ -18,7 +18,7 @@ Check who the coders, writers, translators, etc were for everything in the chang
 
 Checkout the `beta` or `stable` branch as appropriate to the release. Merge in the relevant content. If everything in `dev` is to be included, this is a simple `git merge dev`. If some things in `dev` are not going to be released, you may find it helpful to first create a temporary branch, delete the unwanted files in this branch, and then merge this temporary branch into the release branch. Alternatively, you might checkout the release branch and then use `git checkout dev -- [files]` to add just the listed files from `dev` into the checked out branch. Often this is more tedious, but can be helpful in some cases.
 
-Note that access to the `beta` and `stable` branches is limited to repo admins. I have invited all the Admins as repo admins, but not everyone has accepted their invitation. Also, if necessary, current admins can invite new admins under the `Settings/Collaborators & Teams` tab of the repo. Probably preferable to limit this to admins unless someone else is needed, but they are needed this is how to add them.
+Note that access to the `beta` and `stable` branches is limited to repo admins. I have invited all the Admins as repo admins, but not everyone has accepted their invitation. Also, if necessary, current admins can invite new admins under the `Settings/Collaborators & Teams` tab of the repo. Probably preferable to limit this to admins unless someone else is needed, but if they are needed this is how to add them.
 
 ### Tell the team the release branch name
 
@@ -31,5 +31,5 @@ Use `python copy_english.py` from the command line in the mod's root directory t
 ### Create a release tag or branch
 It's nice to know what exact commit we released, so create a branch with `git checkout -b v1.#(.#)` or a tag with `git tag v1.#(.#)`. This should be done with the *exact* code we release.
 
-### Afterword, clean up
+### Afterward, clean up
 It's generally nice to revert any localization patches you made with `git revert [commit #]`. Once this is done, check out the `master` branch and merge it to here, since the most recent release is generally where you want people to start developing new features from.
