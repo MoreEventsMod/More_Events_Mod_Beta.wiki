@@ -15,11 +15,18 @@ Version 1.6 (#########)
 - Added Molten Core Anomaly
 - Added Gaia Troubles Event
 - Added Subspace Beacon Anomaly
+- Added Extinct Abductors Anomaly
+- Added Ancient Satellite Anomaly
+- Added Command System Anomaly
+- Added Hidden Tundra Anomaly
 
 ##Improvements and Fixes 
-- Fixed hidden Tundra anomaly (anomaly category was bugged and anomaly success was not connected to the correct event)
+- Adapt Star Survey so that if the Extra Events Mod's star survey type event spawns, ours will not (and alert that mod when our star survey is spawned).
 - Precursor amendment now only spawns events for human players
 - Fixed issue with We Are Gods event repeatedly happening, the event should now only fire once
+- Fixed spurious error log entries and Science Convention AI weighting
+- We Are Gods event no longer happens multiple times
+- Various minor fixes
 
 ##Longform (goes in spoiler block)
 
@@ -27,7 +34,9 @@ Version 1.6 (#########)
 * **Giant Tank** -- A leftover of a civilization that knew only war -_By Malthus and asnys_
 * **Matrix**  -- A neural network complex is the only thing that is left of this civilisation -_By Malthus_
 * **Shapes under Ice** -- Kilometres-wide spots are seen moving slowly beneath the ice of a frozen world. _-By ForeMole and LamilLerran_
-* **Living Asteroids** -- _-By ForeMole and Malthus_
+* **Living Asteroids** -- TODO _-By ForeMole and Malthus_
 * **Molten Core** -- A molten planet has literal oceans of lava, extreme even for such seismically active worlds. _-By ForeMole and LamilLerran_
 * **Subspace Beacon** -- A mysterious ping is emitted from an asteroid -- or perhaps something else nearby. _-By ForeMole and LamilLerran_
 * **Gaia Troubles** -- An artifact is found on a Gaia world, how will you deal with it? _-By mbetts_
+* **Extinct Abductors** -- TODO _-By Malthus_
+* **Hidden Tundra** -- TODO _-By Maria and wtlnd_
