@@ -37,5 +37,5 @@ Version 1.6 (20.09.2016)
 * **Molten Core** -- A molten planet has literal oceans of lava, extreme even for such seismically active worlds. _-By ForeMole and LamilLerran_
 * **Subspace Beacon** -- A mysterious ping is emitted from an asteroid -- or perhaps something else nearby. _-By ForeMole and LamilLerran_
 * **Gaia Troubles** -- An artifact is found on a Gaia world, how will you deal with it? _-By mbetts_
-* **Extinct Abductors** -- A mysterious find reveals knowledge about your species' distand past and possible future _-By Malthus_
+* **Extinct Abductors** -- A mysterious find reveals knowledge about your species' distant past and possible future _-By Malthus_
 * **Hidden Tundra** -- TODO _-By Maria and wtlnd_
