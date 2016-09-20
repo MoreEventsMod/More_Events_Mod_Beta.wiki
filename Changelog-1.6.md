@@ -33,7 +33,7 @@ Version 1.6 (20.09.2016)
 * **Giant Tank** -- A leftover of a civilization that knew only war -_By Malthus and asnys_
 * **Neural Network**  -- A neural network complex is the only thing that is left of this civilisation -_By Malthus_
 * **Shapes under Ice** -- Kilometres-wide spots are seen moving slowly beneath the ice of a frozen world. _-By ForeMole and LamilLerran_
-* **Living Asteroids** -- TODO _-By ForeMole and Malthus_
+* **Living Asteroids** -- Strange energy emissions indicate life on these barren rocks _-By ForeMole and Malthus_
 * **Molten Core** -- A molten planet has literal oceans of lava, extreme even for such seismically active worlds. _-By ForeMole and LamilLerran_
 * **Subspace Beacon** -- A mysterious ping is emitted from an asteroid -- or perhaps something else nearby. _-By ForeMole and LamilLerran_
 * **Gaia Troubles** -- An artifact is found on a Gaia world, how will you deal with it? _-By mbetts_
