@@ -39,3 +39,5 @@ Version 1.6 (20.09.2016)
 * **Gaia Troubles** -- An artifact is found on a Gaia world, how will you deal with it? _-By mbetts_
 * **Extinct Abductors** -- A mysterious find reveals knowledge about your species' distant past and possible future _-By Malthus_
 * **Hidden Tundra** -- TODO _-By Maria and wtlnd_
+* **Command System** -- A tomb world contains an elaborate mechanism for protecting leadership during nuclear war. _-By ForeMole and LamilLerran_
+* **Ancient Satellite** -- You find a satellite in blazingly close orbit to a star. _-By ForeMole and LamilLerran_
