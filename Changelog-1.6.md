@@ -3,7 +3,7 @@ More Events Mod
 -----------------------
 Changelog 
 -----------------------
-Version 1.6 (#########)
+Version 1.6 (20.09.2016)
 -----------------------
 ##Additions
 
@@ -15,7 +15,7 @@ Version 1.6 (#########)
 - Added Molten Core Anomaly
 - Added Gaia Troubles Event
 - Added Subspace Beacon Anomaly
-- Added Extinct Abductors Anomaly
+- Added Extinct Abductors Questline (starts with an anomaly)
 - Added Ancient Satellite Anomaly
 - Added Command System Anomaly
 - Added Hidden Tundra Anomaly
@@ -23,7 +23,6 @@ Version 1.6 (#########)
 ##Improvements and Fixes 
 - Adapt Star Survey so that if the Extra Events Mod's star survey type event spawns, ours will not (and alert that mod when our star survey is spawned).
 - Precursor amendment now only spawns events for human players
-- Fixed issue with We Are Gods event repeatedly happening, the event should now only fire once
 - Fixed spurious error log entries and Science Convention AI weighting
 - We Are Gods event no longer happens multiple times
 - Various minor fixes
@@ -38,5 +37,5 @@ Version 1.6 (#########)
 * **Molten Core** -- A molten planet has literal oceans of lava, extreme even for such seismically active worlds. _-By ForeMole and LamilLerran_
 * **Subspace Beacon** -- A mysterious ping is emitted from an asteroid -- or perhaps something else nearby. _-By ForeMole and LamilLerran_
 * **Gaia Troubles** -- An artifact is found on a Gaia world, how will you deal with it? _-By mbetts_
-* **Extinct Abductors** -- TODO _-By Malthus_
+* **Extinct Abductors** -- A mysterious find reveals knowledge about your species' distand past and possible future _-By Malthus_
 * **Hidden Tundra** -- TODO _-By Maria and wtlnd_
