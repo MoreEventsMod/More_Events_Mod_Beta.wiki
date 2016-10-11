@@ -27,7 +27,7 @@ You also should specify a default text editor, as failing to do so can sometimes
 
     git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -nosession"
 
-The extra flags after the path are important, but vary based by editor; I'm not sure what they are for non-Notepad++ editors (if you know, and it to the wiki!)
+The extra flags after the path are important, but vary based by editor; I'm not sure what they are for non-Notepad++ editors (if you know, add it to the wiki!)
 
 #Connecting a Remote Repository
 (You can skip this step if you've already set up GitHub Desktop.)
