@@ -32,7 +32,7 @@ The extra flags after the path are important, but vary based by editor; I'm not 
 #Connecting a Remote Repository
 (You can skip this step if you've already set up GitHub Desktop.)
 
-Navigate in the command line to the folder you want to install the More_Events_Mod project files in (I recommend `.../Paradox Interactive/Stellaris/mod` for ease of in-game testing). If you already have a More_Events_Mod folder in this location, you will need to move it somewhere else (unless it already exists because you created it in GitHub Desktop or with a `git clone` command or equivalent -- in which case you can skip this whole step). Now enter `git clone https://github.com/Your-GitHub-Username/More_Events_Mod_Beta/` replacing Your-GitHub-Username with whatever your GitHub username is.
+Navigate in the command line to the folder you want to install the More_Events_Mod project files in (I recommend `.../Paradox Interactive/Stellaris/mod` for ease of in-game testing). If you already have a More_Events_Mod folder in this location, you will need to move it somewhere else (unless it already exists because you created it in GitHub Desktop or with a `git clone` command or equivalent -- in which case you can skip this whole step). Now enter `git clone https://github.com/MoreEventsMod/More_Events_Mod_Beta/`.
 
 Now you should be properly set up. To confirm this, type
 
@@ -48,7 +48,7 @@ The output should read
 #Setting `upstream`
 To make it easier to submit work to our project, I recommend entering
 
-    git remote add upstream https://github.com/VonMourn/More_Events_Mod_Beta.git
+    git remote add upstream https://github.com/MoreEventsMod/More_Events_Mod_Beta.git
 
 which will give the name `upstream` to the main project repository on GitHub.
 
@@ -57,7 +57,7 @@ Before you make changes or additions to the code, you need to tell which version
 
     git checkout [branchname]
 
-If you are adding a new feature, you should start from the master branch, so enter the command `git checkout master`. If you are modifying a feature, you should start with that feature's branch.
+If you are adding a new feature, you should start from the master branch, so enter the command `git checkout master`. If you are modifying a feature, you should start with that feature's branch (which may be specific to the feature or may be the `dev` branch -- feel free to ask in chat if you're uncertain).
 
 If it has been a while since you cloned the repository, you should update to the latest version of the branch (otherwise you will just get the version that existed when you cloned the repository). To do this, type
 
@@ -70,7 +70,7 @@ When you are ready to save changes you have made in git, type
 
     git commit -a -m "[description]"
 
-where [description] is a short (one line) summary of what you have changed. This summary is mandatory.
+where [description] is a short (one line of max 72 characters) summary of what you have changed. This summary is mandatory.
 
 You can confirm that this worked correctly by typing `git status`, which should say that there is "nothing to commit, working directory clean". You can also use `git status` at any time to see if you have committed all your current work to git -- if so, you'll get the same message, if not, you'll get a list of files that differ from the current commit.
 
@@ -94,11 +94,13 @@ Note that you cannot switch branches if you have made changes that you have not 
 #Pushing Your Work (publishing it to your GitHub fork)
 If you want to publish your work to your GitHub fork so that other members of the project can see it, you will need to use the `push` command. To do this, type
 
-    git push origin [branchname]
+    git push upstream [branchname]
 
 where [branchname] is the name of the branch you want to publish.
 
 #Submitting Pull Requests (submitting your work to the mod)
+
+_**Note:** This section is outdated. Pushing your work is sufficient to submit it to the mod in the current workflow, so this section is unnecessary._
 
 When you are ready to have the work included in the mod, you will submit a pull request. This is done on the GitHub website, rather than through git. Before you can submit a pull request, you first have to push the branch you want included in the mod to your GitHub fork. Then, navigate to that branch on your GitHub account. Near the top left, you should see a "New pull request" button. Click this.
 
