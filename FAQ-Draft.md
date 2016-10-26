@@ -5,7 +5,7 @@ A : ALL OF THEM
 Q: How many is 'all of them'?  
 A: ALL OF THEM  
 Q: Ok but seriously, how many?  
-A: When we last counted, more than 40, but not enough to hit to be the answer to the Ultimate Question of Life, The Universe, and Everything. That is to say, 41.  
+A: When we last counted, more than 40, but not enough to be the answer to the Ultimate Question of Life, The Universe, and Everything. That is to say, 41.  
 Q: When did you last count?  
 A: When we had exactly 41 events so we could make a bad joke in our FAQ  
 Q: Is the whole FAQ going to be like this?  
