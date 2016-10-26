@@ -26,3 +26,5 @@ Q : Who are the members that have worked on this mod?
 A : Yes  
 Q : Don't you want credit for your work?  
 A : Oh, right, yes we do. Check credits.txt in the root directory of the downloaded mod for an up-to-date list.  
+Q : Who's responsible for this disaster of an FAQ?  
+A : Not me  
