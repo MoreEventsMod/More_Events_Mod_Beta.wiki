@@ -85,9 +85,7 @@ If you want to switch branches, type
 
     git checkout [branchname]
 
-where [branchname] is the existing branch you want to switch to.
-
-You can see a list of branch names by entering
+where [branchname] is the existing branch you want to switch to. You can see a list of branch names by entering
 
     git branch
 
