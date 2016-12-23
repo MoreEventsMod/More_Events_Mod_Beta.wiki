@@ -5,9 +5,7 @@ Also note that git is the original program github was designed to work with. It 
 This is a rather minimal introduction, intended to get you the basics to use git for our project as quickly as possible. Git is a very popular piece of version control software, and if you want to learn more than project-specific basics, I recommend reading [this book](https://git-scm.com/book/en/v2/), particularly chapters 1 and 2.
 
 #GitHub Account
-If you do not already have a GitHub account, create one at https://github.com/join. Once you have an account, you should create a fork of the main project by going to https://github.com/MoreEventsMod/More_Events_Mod_Beta while logged in and clicking the "Fork" button at the top right.
-
-Once you have a GitHub account set up, you may want to try the GitHub tutorial, which will get you started in git as well: https://guides.github.com/activities/hello-world/
+If you do not already have a GitHub account, create one at https://github.com/join. Once you have a GitHub account set up, you may want to try the GitHub tutorial, which will get you started in git as well: https://guides.github.com/activities/hello-world/
 
 #Installation
 If you previously used GitHub Desktop, then git is already installed. Otherwise, download and install git. If you need them, instructions are available [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
@@ -88,6 +86,10 @@ If you want to switch branches, type
     git checkout [branchname]
 
 where [branchname] is the existing branch you want to switch to.
+
+You can see a list of branch names by entering
+
+    git branch
 
 Note that you cannot switch branches if you have made changes that you have not yet committed to git (except by using `git stash`, which is too advanced for this tutorial).
 
