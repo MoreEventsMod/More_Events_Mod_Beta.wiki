@@ -87,7 +87,7 @@ _The [[getting started with git|git-tutorial]] tutorial is a good guide to worki
 ###How do I download the mod to work on?
 
 ###How do I set up a GitHub account?
-Create one at create one at [https://github.com/join]. Once it's created, @ message the admins with your username so we can add your account to our GitHub organization and repository.
+Create one at create one at https://github.com/join. Once it's created, @ message the admins with your username so we can add your account to our GitHub organization and repository.
 
 ###How do I set up git?
 
