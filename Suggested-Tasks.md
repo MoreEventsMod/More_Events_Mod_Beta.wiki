@@ -11,5 +11,4 @@
 * Write an anomaly! You can get ideas from the [idea label on the issue tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues?q=is%3Aissue+is%3Aopen+label%3Aidea) or use your own idea. There's an [anomaly template](https://docs.google.com/document/d/18mmeUjJSsvviRNUKifmr_tTFcpy2s6FsdziwOFREZ2s) that will tell you what you need to write -- you can append your write up to the end of that file (be sure to note that you wrote it so we know who to ask for questions and can give you proper credit), or if you have a coder you're working with just send it to them.
 
 #For Coders
-* Testing and bugfixing is always good! Take a look at the [Issue tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues), especially [for bugs](https://github.com/MoreEventsMod/More_Events_Mod_Beta/labels/bug)
-* Code and test one of the [anomalies that has already been written up](https://docs.google.com/document/d/18mmeUjJSsvviRNUKifmr_tTFcpy2s6FsdziwOFREZ2s).
+* Testing and bugfixing is always good! Take a look at the [Issue tracker](https://github.com/MoreEventsMod/More_Events_Mod_Beta/issues), especially [for bugs](https://github.com/MoreEventsMod/More_Events_Mod_Beta/labels/bug).
