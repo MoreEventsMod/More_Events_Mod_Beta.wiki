@@ -83,10 +83,11 @@ The recommended approach is to [assign yourself](https://github.com/MoreEventsMo
 ###How do I add my translation to the mod?
 
 ##GitHub
-_The [[getting started with git|git-tutorial]] tutorial is a good guide to working with GitHub, especially if you are ok with using the command line._
+_The [[getting started with git|git-tutorial]] tutorial is a good guide to working with GitHub, especially if you are ok with using the command line. If you would rather not use the command line, you can use the [[GitHub Desktop|Github-Desktop-Tutorial]] tutorial instead, although note that our git experts will be less able to troubleshoot it if you have difficulties._
 ###How do I download the mod to work on?
 
 ###How do I set up a GitHub account?
+Create one at create one at [https://github.com/join]. Once it's created, @ message the admins with your username so we can add your account to our GitHub organization and repository.
 
 ###How do I set up git?
 
