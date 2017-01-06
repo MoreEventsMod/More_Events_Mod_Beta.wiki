@@ -91,22 +91,12 @@ where [branchname] is the existing branch you want to switch to. You can see a l
 
 Note that you cannot switch branches if you have made changes that you have not yet committed to git (except by using `git stash`, which is too advanced for this tutorial).
 
-#Pushing Your Work (publishing it to your GitHub fork)
-If you want to publish your work to your GitHub fork so that other members of the project can see it, you will need to use the `push` command. To do this, type
+#Pushing Your Work (publishing it to GitHub)
+If you want to publish your work to GitHub so that other members of the project can use it, you will need to use the `push` command. To do this, type
 
     git push origin [branchname]
 
 where [branchname] is the name of the branch you want to publish.
-
-#Submitting Pull Requests (submitting your work to the mod)
-
-_**Note:** This section is outdated. Pushing your work is sufficient to submit it to the mod in the current workflow, so this section is unnecessary._
-
-When you are ready to have the work included in the mod, you will submit a pull request. This is done on the GitHub website, rather than through git. Before you can submit a pull request, you first have to push the branch you want included in the mod to your GitHub fork. Then, navigate to that branch on your GitHub account. Near the top left, you should see a "New pull request" button. Click this.
-
-Verify that the "base fork" is the MoreEventMod organization's version of the repository and that the "head fork" is your version of the repository. Also ensure that the "compare" branch is the branch you want to submit and that the "base" branch is either `master` (if you are adding a new feature) or the appropriate feature branch (if you are modifying an existing feature). Click "Add pull request", add a title and description so our admins know what you're submitting and click submit.
-
-Know that until our admins accept your request, any changes you push to this branch of your repository on GitHub will also be added to your pull request. This is useful if you have last minute corrections or additions, but if you want to work on something else, you need to do so in a different branch (at least until your pull request has been accepted).
 
 #Pulling (getting newer versions of the project)
 If you want to get a more recent version of our project (i.e., if someone else has made changes and you want them on your computer), you will need to pull from GitHub. To do this, first commit your current work, then type
