@@ -85,18 +85,46 @@ The recommended approach is to [assign yourself](https://github.com/MoreEventsMo
 ##GitHub
 _The [[getting started with git|git-tutorial]] tutorial is a good guide to working with GitHub, especially if you are ok with using the command line. If you would rather not use the command line, you can use the [[GitHub Desktop|Github-Desktop-Tutorial]] tutorial instead, although note that our git experts will be less able to troubleshoot it if you have difficulties._
 ###How do I download the mod to work on?
+See the instructions in the [[Connecting a Remote Repository|https://github.com/MoreEventsMod/More_Events_Mod_Beta/wiki/Git-Tutorial#connecting-a-remote-repository]] section of the git tutorial. You may need to follow earlier instructions in that tutorial as well if you don't have git set up.
 
 ###How do I set up a GitHub account?
 Create one at create one at https://github.com/join. Once it's created, @ message the admins with your username so we can add your account to our GitHub organization and repository.
 
 ###How do I set up git?
+The [[getting started with git|git-tutorial]] tutorial walks you through the setup process. If you want to avoid the command line, you can instead use the [[GitHub Desktop|Github-Desktop-Tutorial]] tutorial, although our git experts will be less able to help you with it.
 
-###How do I determine which branch to check out?
+###How do I determine which branch to checkout?
+* If you are testing someone else's code, checkout `dev`.
+* If you are translating text that already exists in English, checkout `dev`. Some translators prefer to have a branch for their language. This works just fine if you want to do it, but it is not required.
+* If you are coding a new feature, checkout `master` and then immediately create a new branch for your feature (using `git checkout -b name-of-new-feature`).
+* If you are working on an existing feature that has already begun testing, checkout `dev`.
+* If you are working on an existing feature that has not begun testing, ask the initial author what the branch is named. If you can't reach the initial author, you can browse branch names using the command `git branch`.
+
+More details on what branches we have are available on [[the branch structure wiki page|https://github.com/MoreEventsMod/More_Events_Mod_Beta/wiki/Branch-Structure]].
 
 ###How do I check out a branch?
+The basic command is `git checkout branch-name`. You probably want to update with the most recent changes first though; do this with `git pull origin branch-name` (this assumes you have given our repository the name `origin` in git by using the command `git remote add origin https://github.com/MoreEventsMod/More_Events_Mod_Beta.git`).
+
+More details on these commands are in [[the git tutorial|https://github.com/MoreEventsMod/More_Events_Mod_Beta/wiki/Git-Tutorial#checking-out-a-branch-to-work-on]].
 
 ###How do I save changes in git?
+Use the command `git commit -a -m "[description]"` where [description] is a mandatory summary of what you did with a maximum of 72 characters. 
+
+More details on this command are in [[the git tutorial|https://github.com/MoreEventsMod/More_Events_Mod_Beta/wiki/Git-Tutorial#committing-your-work-saving-it-in-git]].
 
 ###How do I upload my work?
+Use the command `git push origin name-of-branch-to-be-uploaded`. This assumes you have given our repository the name `origin` in git by using the command `git remote add origin https://github.com/MoreEventsMod/More_Events_Mod_Beta.git`.
+
+More details on this command are in [[the git tutorial|https://github.com/MoreEventsMod/More_Events_Mod_Beta/wiki/Git-Tutorial#pushing-your-work-publishing-it-to-github]].
 
 ###How do I merge my work into `dev`?
+_(Throughout this section it is assumed that you have given our repository the name `origin` in git by using the command `git remote add origin https://github.com/MoreEventsMod/More_Events_Mod_Beta.git`.)_
+
+First you probably want to pull the most recent version of `dev` using
+```git checkout dev
+git pull origin dev```
+While staying in the `dev` branch, merge `branch-to-merge` with
+```git merge branch-to-merge```
+If you are especially unlucky, you may get a merge conflict. Ask in discord for help; in the meantime, you can abort the merge with `git merge --abort`.
+
+After merging into `dev`, there's a good chance you also want to push your work (`git push origin dev`).
