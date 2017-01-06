@@ -43,12 +43,12 @@ The output should read
 
 (The branch might have a different name.)
 
-#Setting `upstream`
+#Setting `origin`
 To make it easier to submit work to our project, I recommend entering
 
-    git remote add upstream https://github.com/MoreEventsMod/More_Events_Mod_Beta.git
+    git remote add origin https://github.com/MoreEventsMod/More_Events_Mod_Beta.git
 
-which will give the name `upstream` to the main project repository on GitHub.
+which will give the name `origin` to the main project repository on GitHub.
 
 #Checking Out a Branch to Work On
 Before you make changes or additions to the code, you need to tell which version of the code you want to modify. To do this, you `checkout` the appropriate branch. The command to do this is
@@ -59,7 +59,7 @@ If you are adding a new feature, you should start from the master branch, so ent
 
 If it has been a while since you cloned the repository, you should update to the latest version of the branch (otherwise you will just get the version that existed when you cloned the repository). To do this, type
 
-    git pull upstream [branchname]
+    git pull origin [branchname]
 
 At this point you are ready to make your changes using whatever program you like. When you are ready to save your work in git, continue with the next step of the tutorial (Note: If you are adding or changing more than one feature, you should come back to git, commit your work, and check out a new branch between features. Do not edit more than one feature per commit!)
 
@@ -94,7 +94,7 @@ Note that you cannot switch branches if you have made changes that you have not 
 #Pushing Your Work (publishing it to your GitHub fork)
 If you want to publish your work to your GitHub fork so that other members of the project can see it, you will need to use the `push` command. To do this, type
 
-    git push upstream [branchname]
+    git push origin [branchname]
 
 where [branchname] is the name of the branch you want to publish.
 
@@ -115,7 +115,7 @@ If you want to get a more recent version of our project (i.e., if someone else h
 
 where [branchname] is the branch you want to update. Then type
 
-    git pull upstream [branchname]
+    git pull origin [branchname]
 
 This will download the latest version of our mod and merge it with your current work. It is possible this will lead to a merge conflict. If that happens, I recommend asking for help in discord; in the meantime, you can cancel the pull by entering
 
