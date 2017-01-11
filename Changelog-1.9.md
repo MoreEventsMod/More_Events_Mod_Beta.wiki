@@ -7,12 +7,21 @@ TODO: Anything after Friday, January 6th.
 - Added Accelerated Evolution Colony Event
 - Imported LEX
 - Added Crystal Pyramid Anomaly
-- (Already in 1.8.1 but not in 1.8) Added Pi Writing Anomaly
+- Added Ancient Robots Colony Event
 
-##Improvements and Fixes 
-- Various minor fixes
+##Improvements and Fixes
+- changes to game rules
+  - you are now able to bombard your own colonies if they are occupied by hostile factions (like giant beasts (vanilla))
+  - pops are no longer allowed to leave an occupied planet via automigration
+- Orila Quest (Extinct Abductors Quest 1)
+  - changed reward ship to have "Sentient Battleship AI" to let it use its "Titan Beam" more often
+  - added failsafe to ensure 4 systems are targeted after the first project
+  - changed giant crystal to crystal country (was drone before accidently)
+- introduced various new event pictures of which some have already been applied to existing events (many thanks to the artists)
+- various minor fixes
 
 ##Longform (goes in spoiler block)
 
 * **Ancient Factory** -- Discover the ruins of an automated mega-factory -_By ForeMole and Lamil_
+* **Ancient Robots** -- Mining teams on one of your Colonies discover remnants of a long gone civilization -_By Asnys and Malthus_
 TODO: all the others
