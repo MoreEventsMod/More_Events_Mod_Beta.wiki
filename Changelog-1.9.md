@@ -23,5 +23,5 @@ TODO: Anything after Friday, January 6th.
 ##Longform (goes in spoiler block)
 
 * **Ancient Factory** -- Discover the ruins of an automated mega-factory -_By ForeMole and Lamil_
-* **Ancient Robots** -- Mining teams on one of your Colonies discover remnants of a long gone civilization -_By Asnys and Malthus_
+* **Ancient Robots** -- Mining teams on one of your colonies discover remnants of a long gone civilization -_By Asnys and Malthus_
 TODO: all the others
