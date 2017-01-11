@@ -5,7 +5,7 @@ TODO: Anything after Friday, January 6th.
 - Added Ancient Factory Anomaly
 - Added Abandoned Mecha Anomaly
 - Added Accelerated Evolution Colony Event
-- Imported LEX
+- Imported LEX (Late Game Hardmode Events initiated by the player - won´t happen randomly)
 - Added Crystal Pyramid Anomaly
 - Added Ancient Robots Colony Event
 
