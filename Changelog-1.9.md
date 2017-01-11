@@ -18,6 +18,8 @@ TODO: Anything after Friday, January 6th.
   - added failsafe to ensure 4 systems are targeted after the first project
   - changed giant crystal to crystal country (was drone before accidently)
 - introduced various new event pictures of which some have already been applied to existing events (many thanks to the artists)
+- Hidden Tundra Anomaly
+  - now gets planet modifier, tile blockers and some ressources on planet class change
 - various minor fixes
 
 ##Longform (goes in spoiler block)
