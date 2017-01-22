@@ -9,6 +9,7 @@ TODO: Anything after Friday, January 6th.
 - Added Crystal Pyramid Anomaly
 - Added Ancient Robots Colony Event
 - Added Sleepers Observation Post Event
+- Added Stellar Cloud Anomaly
 
 ##Improvements and Fixes
 - changes to game rules
@@ -28,5 +29,6 @@ TODO: Anything after Friday, January 6th.
 * **Ancient Factory** -- Discover the ruins of an automated mega-factory -_By ForeMole and Lamil_
 * **Ancient Robots** -- Mining teams on one of your colonies discover remnants of a long gone civilization -_By Asnys and Malthus_
 * **Sleepers** -- One of your observation posts reports unusual energy readings originating from below the surface of a primitive civilisation's planet. - By ViolentBeetle and Malthus
+* **Stellar Cloud** -- 
 
 TODO: all the others
