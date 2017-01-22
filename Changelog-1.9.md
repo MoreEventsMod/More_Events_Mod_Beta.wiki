@@ -24,7 +24,7 @@ TODO: Anything after Friday, January 6th.
 - Hidden Tundra Anomaly
   - now gets planet modifier, tile blockers and some ressources on planet class change
 - We are Gods Observation Post Event
-  - changed Meantime to happen to 5000 months (like vanilla observation post events) and made it happen max one time per empire instead of galaxy
+  - changed meantime to happen to 5000 months (like vanilla observation post events) and made it happen max one time per empire instead of galaxy
 - various minor fixes
 
 ##Longform (goes in spoiler block)
