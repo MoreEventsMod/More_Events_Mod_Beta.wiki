@@ -11,6 +11,7 @@ TODO: Anything after Friday, January 6th.
 - Added Sleepers Observation Post Event
 - Added Stellar Cloud Anomaly
 - Added Flight Recorder Anomaly
+- Added Lava Fortress Anomaly
 
 ##Improvements and Fixes
 - changes to game rules
@@ -34,5 +35,6 @@ TODO: Anything after Friday, January 6th.
 * **Sleepers** -- One of your observation posts reports unusual energy readings originating from below the surface of a primitive civilisation's planet. -_By ViolentBeetle and Malthus_
 * **Stellar Cloud** -- Our sensors indicate the presence of multiple solid structures in close proximity to the star. -_By ViolentBeetle and Blimmie_
 * **Flight Recorder** -- You are picking up a repeating signal originating from an orbit around this star. -_By ViolentBeetle and Blimmie_
+* **Lava Fortress** -- Someone has struck the earth on this inhabitable fiery world long ago. Digging deep for valuable treasures... -_By ViolentBeetle and Malthus
 
 TODO: all the others
