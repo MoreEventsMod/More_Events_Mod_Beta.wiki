@@ -12,6 +12,7 @@ TODO: Anything after Friday, January 6th.
 - Added Stellar Cloud Anomaly
 - Added Flight Recorder Anomaly
 - Added Lava Fortress Anomaly
+- Added Solar Riches Anomaly
 
 ##Improvements and Fixes
 - changes to game rules
