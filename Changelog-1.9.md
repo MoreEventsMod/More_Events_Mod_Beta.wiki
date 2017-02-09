@@ -13,6 +13,7 @@ TODO: Anything after Friday, January 6th.
 - Added Flight Recorder Anomaly
 - Added Lava Fortress Anomaly
 - Added Solar Riches Anomaly
+- Added Ancient Graveyard Anomaly
 
 ##Improvements and Fixes
 - changes to game rules
@@ -37,5 +38,6 @@ TODO: Anything after Friday, January 6th.
 * **Stellar Cloud** -- Our sensors indicate the presence of multiple solid structures in close proximity to the star. -_By ViolentBeetle and Blimmie_
 * **Flight Recorder** -- You are picking up a repeating signal originating from an orbit around this star. -_By ViolentBeetle and Blimmie_
 * **Lava Fortress** -- Someone has struck the earth on this inhabitable fiery world long ago. Digging deep for valuable treasures... -_By ViolentBeetle and Malthus_
+* **Ancient Graveyard** -- you have came across a burial ground from an unknown civilization. -_By ViolentBeetle and  BLimmie_
 
 TODO: all the others
