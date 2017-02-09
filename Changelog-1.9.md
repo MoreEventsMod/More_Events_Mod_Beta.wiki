@@ -40,7 +40,7 @@ TODO: Anything after Friday, January 6th.
 * **Flight Recorder** -- You are picking up a repeating signal originating from an orbit around this star. -_By ViolentBeetle and Blimmie_
 * **Lava Fortress** -- Someone has struck the earth on this inhabitable fiery world long ago. Digging deep for valuable treasures... -_By ViolentBeetle and Malthus_
 * **Ancient Graveyard** -- You have came across a burial ground from an unknown civilization. -_By ViolentBeetle and BLimmie_
-* **Crystal Pyramid** -- One of our scientists team has found an energy source deeply buried under ice and would like to investigate it. -_By ForeDaMole and Tuttu
-* **Lunar Gate** -- The discovery of a new, unique element could allow us to build a Lunar Gate around one of our Moon. -_By R3miel7 and Tuttu
+* **Crystal Pyramid** -- One of our scientists team has found an energy source deeply buried under ice and would like to investigate it. -_By ForeDaMole and Tuttu_
+* **Lunar Gate** -- The discovery of a new, unique element could allow us to build a Lunar Gate around one of our Moon. -_By R3miel7 and Tuttu_
 
 TODO: all the others
