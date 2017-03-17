@@ -29,6 +29,7 @@ TODO: Anything after Friday, January 6th.
   - now gets planet modifier, tile blockers and some ressources on planet class change
 - We are Gods Observation Post Event
   - changed meantime to happen to 5000 months (like vanilla observation post events) and made it happen max one time per empire instead of galaxy
+- Star Survey will now only target safe systems
 - various minor fixes
 
 ##Longform (goes in spoiler block)
