@@ -30,7 +30,7 @@ TODO: Anything after Friday, January 6th.
 - We are Gods Observation Post Event
   - changed meantime to happen to 5000 months (like vanilla observation post events) and made it happen max one time per empire instead of galaxy
   - fixed wrong localisation link for the second option
-- Eager Traders Even
+- Eager Traders Event
   - changed MTTH to 30 days to prevent rare event overflow
   - changed it to happen only once per playthrough and not necessarily when meeting the first fitting civ
 - Star Survey will now only target safe systems
