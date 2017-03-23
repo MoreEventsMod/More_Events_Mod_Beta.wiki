@@ -34,6 +34,9 @@ TODO: Anything after Friday, January 6th.
   - changed MTTH to 30 days to prevent rare event overflow
   - changed it to happen only once per playthrough and not necessarily when meeting the first fitting civ
 - Star Survey will now only target safe systems
+- Spiritualist Pilgrimage
+  - will now only happen with standard empires
+  - will not happen while having closed borders or being rival
 - various minor fixes
 
 ##Longform (goes in spoiler block)
