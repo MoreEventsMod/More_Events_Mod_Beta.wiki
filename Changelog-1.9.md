@@ -29,6 +29,10 @@ TODO: Anything after Friday, January 6th.
   - now gets planet modifier, tile blockers and some ressources on planet class change
 - We are Gods Observation Post Event
   - changed meantime to happen to 5000 months (like vanilla observation post events) and made it happen max one time per empire instead of galaxy
+  - fixed wrong localisation link for the second option
+- Eager Traders Even
+  - changed MTTH to 30 days to prevent rare event overflow
+  - changed it to happen only once per playthrough and not necessarily when meeting the first fitting civ
 - Star Survey will now only target safe systems
 - various minor fixes
 
@@ -42,6 +46,6 @@ TODO: Anything after Friday, January 6th.
 * **Lava Fortress** -- Someone has struck the earth on this inhabitable fiery world long ago. Digging deep for valuable treasures... -_By ViolentBeetle and Malthus_
 * **Ancient Graveyard** -- You have came across a burial ground from an unknown civilization. -_By ViolentBeetle and BLimmie_
 * **Crystal Pyramid** -- One of our scientists team has found an energy source deeply buried under ice and would like to investigate it. -_By ForeDaMole and Tuttu_
-* **Lunar Gate** -- The discovery of a new, unique element could allow us to build a Lunar Gate around one of our Moon. -_By R3miel7 and Tuttu_
+* **Lunar Gate** -- The discovery of a new, unique element could allow us to build a wormhole nexus at one of our Moons. -_By R3miel7 and Tuttu_
 
 TODO: all the others
