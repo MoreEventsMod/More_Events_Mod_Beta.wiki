@@ -37,6 +37,8 @@ TODO: Anything after Friday, January 6th.
 - Spiritualist Pilgrimage
   - will now only happen with standard empires
   - will not happen while having closed borders or being rival
+- Elusive Carcosa
+  - opinion modifier applied to all known default empires when receiving this reward and later when establishing contact
 - various minor fixes
 
 ##Longform (goes in spoiler block)
