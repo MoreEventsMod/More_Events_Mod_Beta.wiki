@@ -12,20 +12,18 @@ TODO: Anything after Friday, January 6th.
 - Added Solar Riches Anomaly
 - Added Star Colors Anomaly
 - Added Stellar Cloud Anomaly
-
 #Events
 - Added Accelerated Evolution Colony Event
 - Added Ancient Robots Colony Event
 - Added Lunar Gate Event
 - Added Sleepers Observation Post Event
-
 #Crisis
 - Imported LEX (Late Game Hardmode Events initiated by the player - won´t happen randomly)
 
 ##Improvements and Fixes
 - Orila Quest (Extinct Abductors Quest 1)
   - changed reward ship to have "Sentient Battleship AI" to let it use its "Titan Beam" more often
-  - added failsafe to ensure 4 systems are targeted after the first project
+  - added failsafe to ensure 4 systems are targeted (or spawned) after the first project
   - changed giant crystal to crystal country (was drone before accidently)
   - added new civic and accompanying special government form
 - introduced various new event pictures of which some have already been applied to existing events (many thanks to the artists)
