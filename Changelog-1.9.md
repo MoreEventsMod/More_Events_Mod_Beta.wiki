@@ -1,6 +1,7 @@
 TODO: Anything after Friday, January 6th.
 
 ##Additions
+
 #Anomalies
 - Added Abandoned Mecha Anomaly
 - Added Ancient Factory Anomaly
@@ -12,11 +13,13 @@ TODO: Anything after Friday, January 6th.
 - Added Solar Riches Anomaly
 - Added Star Colors Anomaly
 - Added Stellar Cloud Anomaly
+
 #Events
 - Added Accelerated Evolution Colony Event
 - Added Ancient Robots Colony Event
 - Added Lunar Gate Event
 - Added Sleepers Observation Post Event
+
 #Crisis
 - Imported LEX (Late Game Hardmode Events initiated by the player - won´t happen randomly)
 
