@@ -43,8 +43,8 @@ TODO: Anything after Friday, January 6th.
   - will now only happen with standard empires
   - will not happen while having closed borders or being rival
 - Elusive Carcosa
-  - opinion modifier applied to all known default empires when receiving this reward and later when establishing contact
   - made it more likely to start (made the range of leader trait candidates broader and added a possible link to the sleepers event)
+  - opinion modifier applied to all known default empires when receiving this reward and later when establishing contact
   - ensured a final message happens if a certain outcome is chosen
 - various minor fixes
 
