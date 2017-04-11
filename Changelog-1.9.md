@@ -1,8 +1,8 @@
 TODO: Anything after Friday, January 6th.
 
-##Additions
+## Additions
 
-#Anomalies
+# Anomalies
 - Added Abandoned Mecha Anomaly
 - Added Ancient Factory Anomaly
 - Added Ancient Graveyard Anomaly
@@ -14,16 +14,16 @@ TODO: Anything after Friday, January 6th.
 - Added Star Colors Anomaly
 - Added Stellar Cloud Anomaly
 
-#Events
+# Events
 - Added Accelerated Evolution Colony Event
 - Added Ancient Robots Colony Event
 - Added Lunar Gate Event
 - Added Sleepers Observation Post Event
 
-#Crisis
+# Crisis
 - Imported LEX (Late Game Hardmode Events initiated by the player - won´t happen randomly)
 
-##Improvements and Fixes
+## Improvements and Fixes
 - Orila Quest (Extinct Abductors Quest 1)
   - changed reward ship to have "Sentient Battleship AI" to let it use its "Titan Beam" more often
   - added failsafe to ensure 4 systems are targeted (or spawned) after the first project
@@ -48,7 +48,7 @@ TODO: Anything after Friday, January 6th.
   - ensured a final message happens if a certain outcome is chosen
 - various minor fixes
 
-##Longform (goes in spoiler block)
+## Longform (goes in spoiler block)
 
 * **Ancient Factory** -- Discover the ruins of an automated mega-factory -_By ForeMole and Lamil_
 * **Ancient Robots** -- Mining teams on one of your colonies discover remnants of a long gone civilization -_By Asnys and Malthus_
