@@ -1,29 +1,33 @@
 TODO: Anything after Friday, January 6th.
 
 ##Additions
-
-- Added Ancient Factory Anomaly
+#Anomalies
 - Added Abandoned Mecha Anomaly
-- Added Accelerated Evolution Colony Event
-- Imported LEX (Late Game Hardmode Events initiated by the player - won´t happen randomly)
+- Added Ancient Factory Anomaly
+- Added Ancient Graveyard Anomaly
 - Added Crystal Pyramid Anomaly
-- Added Ancient Robots Colony Event
-- Added Sleepers Observation Post Event
-- Added Stellar Cloud Anomaly
 - Added Flight Recorder Anomaly
+- Added Hollow Asteroid Anomaly
 - Added Lava Fortress Anomaly
 - Added Solar Riches Anomaly
-- Added Ancient Graveyard Anomaly
+- Added Star Colors Anomaly
+- Added Stellar Cloud Anomaly
+
+#Events
+- Added Accelerated Evolution Colony Event
+- Added Ancient Robots Colony Event
 - Added Lunar Gate Event
+- Added Sleepers Observation Post Event
+
+#Crisis
+- Imported LEX (Late Game Hardmode Events initiated by the player - won´t happen randomly)
 
 ##Improvements and Fixes
-- changes to game rules
-  - you are now able to bombard your own colonies if they are occupied by hostile factions (like giant beasts (vanilla))
-  - pops are no longer allowed to leave an occupied planet via automigration
 - Orila Quest (Extinct Abductors Quest 1)
   - changed reward ship to have "Sentient Battleship AI" to let it use its "Titan Beam" more often
   - added failsafe to ensure 4 systems are targeted after the first project
   - changed giant crystal to crystal country (was drone before accidently)
+  - added new civic and accompanying special government form
 - introduced various new event pictures of which some have already been applied to existing events (many thanks to the artists)
 - Hidden Tundra Anomaly
   - now gets planet modifier, tile blockers and some ressources on planet class change
@@ -39,6 +43,8 @@ TODO: Anything after Friday, January 6th.
   - will not happen while having closed borders or being rival
 - Elusive Carcosa
   - opinion modifier applied to all known default empires when receiving this reward and later when establishing contact
+  - made it more likely to start (made the range of leader trait candidates broader and added a possible link to the sleepers event)
+  - ensured a final message happens if a certain outcome is chosen
 - various minor fixes
 
 ##Longform (goes in spoiler block)
@@ -52,5 +58,6 @@ TODO: Anything after Friday, January 6th.
 * **Ancient Graveyard** -- You have came across a burial ground from an unknown civilization. -_By ViolentBeetle and BLimmie_
 * **Crystal Pyramid** -- One of our scientists team has found an energy source deeply buried under ice and would like to investigate it. -_By ForeDaMole and Tuttu_
 * **Lunar Gate** -- The discovery of a new, unique element could allow us to build a wormhole nexus at one of our Moons. -_By R3miel7 and Tuttu_
+* **Hollow Asteroid** -- An asteroid too big for its calculated mass may hold ancient secrets or dangers. -_By ViolentBeetle and Malthus_
 
 TODO: all the others
