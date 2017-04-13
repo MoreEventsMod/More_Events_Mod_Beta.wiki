@@ -50,8 +50,8 @@ TODO: Anything after Friday, January 6th.
 
 # Longform (goes in spoiler block)
 
-* **Abandoned Mecha** -- Old machines of war litter the ground of a devastated world. -_By #######_
-* **Ancient Factory** -- Discover the ruins of an automated mega-factory -_By ForeMole and Lamil_
+* **Abandoned Mecha** -- Old machines of war litter the ground of a devastated world. -_By ForeDaMole and LamilLerran_
+* **Ancient Factory** -- Discover the ruins of an automated mega-factory -_By ForeMole and LamilLerran_
 * **Ancient Graveyard** -- You have came across a burial ground from an unknown civilization. -_By ViolentBeetle and BLimmie_
 * **Crystal Pyramid** -- One of our scientists team has found an energy source deeply buried under ice and would like to investigate it. -_By ForeDaMole and Tuttu_
 * **Flight Recorder** -- You are picking up a repeating signal originating from an orbit around this star. -_By ViolentBeetle and Blimmie_
