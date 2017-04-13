@@ -12,7 +12,7 @@ TODO: Anything after Friday, January 6th.
 - Added Lava Fortress Anomaly
 - Added Solar Riches Anomaly
 - Added Star Colors Anomaly
-- Added Stellar Cloud Anomaly
+- Added Satellite Cloud Anomaly
 
 ## Events
 - Added Accelerated Evolution Colony Event
@@ -50,15 +50,20 @@ TODO: Anything after Friday, January 6th.
 
 # Longform (goes in spoiler block)
 
+* **Abandoned Mecha** --
 * **Ancient Factory** -- Discover the ruins of an automated mega-factory -_By ForeMole and Lamil_
-* **Ancient Robots** -- Mining teams on one of your colonies discover remnants of a long gone civilization -_By Asnys and Malthus_
-* **Sleepers** -- One of your observation posts reports unusual energy readings originating from below the surface of a primitive civilisation's planet. -_By ViolentBeetle and Malthus_
-* **Stellar Cloud** -- Our sensors indicate the presence of multiple solid structures in close proximity to the star. -_By ViolentBeetle and Blimmie_
-* **Flight Recorder** -- You are picking up a repeating signal originating from an orbit around this star. -_By ViolentBeetle and Blimmie_
-* **Lava Fortress** -- Someone has struck the earth on this inhabitable fiery world long ago. Digging deep for valuable treasures... -_By ViolentBeetle and Malthus_
 * **Ancient Graveyard** -- You have came across a burial ground from an unknown civilization. -_By ViolentBeetle and BLimmie_
 * **Crystal Pyramid** -- One of our scientists team has found an energy source deeply buried under ice and would like to investigate it. -_By ForeDaMole and Tuttu_
-* **Lunar Gate** -- The discovery of a new, unique element could allow us to build a wormhole nexus at one of our Moons. -_By R3miel7 and Tuttu_
+* **Flight Recorder** -- You are picking up a repeating signal originating from an orbit around this star. -_By ViolentBeetle and Blimmie_
 * **Hollow Asteroid** -- An asteroid too big for its calculated mass may hold ancient secrets or dangers. -_By ViolentBeetle and Malthus_
+* **Lava Fortress** -- Someone has struck the earth on this inhabitable fiery world long ago. Digging deep for valuable treasures... -_By ViolentBeetle and Malthus_
+* **Added Solar Riches** -- 
+* **Added Star Colors** -- 
+* **Satellite Cloud** -- Our sensors indicate the presence of multiple solid structures in close proximity to the star. -_By ViolentBeetle and Blimmie_
+
+* **Accelerated Evolution** -- 
+* **Ancient Robots** -- Mining teams on one of your colonies discover remnants of a long gone civilization -_By Asnys and Malthus_
+* **Lunar Gate** -- The discovery of a new, unique element could allow us to build a wormhole nexus at one of our Moons. -_By R3miel7 and Tuttu_
+* **Sleepers** -- One of your observation posts reports unusual energy readings originating from below the surface of a primitive civilisation's planet. -_By ViolentBeetle and Malthus_
 
 TODO: all the others
