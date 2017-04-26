@@ -1,7 +1,7 @@
 # Additions
 
 ## Anomalies
-- Added ## Anomaly
+- Added Borehole Anomaly
 
 ## Events
 - Added ## Event
@@ -21,4 +21,7 @@
 
 # Longform (goes in spoiler block)
 
+* **Borehole** -- ## -_By ViolentBeetle_
+
 * **##** -- ## -_By ##_
+
