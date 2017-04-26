@@ -14,6 +14,8 @@
   - reworked the texts to improve readability
   - replaced ambient object with real science ship
   - added sounds (TODO)
+- Orila Quest
+  - replaced the old reward ship with a new model made by Frog (TODO)
 - Added Options Menu to change various mod settings ( accessable through Situation Log )
 - fixed various localisation problems (wrongly linked text strings)
 
