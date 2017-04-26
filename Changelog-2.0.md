@@ -16,7 +16,7 @@
   - added sounds
 - Orila Quest
   - replaced the old reward ship with a new model made by Frog (TODO)
-- Added Options Menu to change various mod settings ( accessable through Situation Log )
+- Added Options Menu to change various mod settings ( accessable through Situation Log ) (TODO)
 - fixed various localisation problems (wrongly linked text strings)
 
 # Longform (goes in spoiler block)
