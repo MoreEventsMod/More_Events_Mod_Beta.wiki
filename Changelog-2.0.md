@@ -7,7 +7,7 @@
 - Added ## Event
 
 ## Crisis
-- Imported LEX (Late Game Hardmode Events initiated by the player - won´t happen randomly - also customizable with our new options menu)
+- Imported LEX (Late Game Hardmode Events initiated by the player - won´t happen randomly - also customizable with our new options menu) (TODO)
 
 # Improvements and Fixes
 - Demon Ship Anomaly
