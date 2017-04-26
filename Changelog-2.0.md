@@ -1,0 +1,21 @@
+# Additions
+
+## Anomalies
+- Added ## Anomaly
+
+## Events
+- Added ## Event
+
+## Crisis
+- Imported LEX (Late Game Hardmode Events initiated by the player - won´t happen randomly)
+
+# Improvements and Fixes
+- Demon Ship Anomaly
+  - reworked the texts to improve readability
+  - replaced ambient object with real science ship
+  - added sounds (TODO)
+- Added Options Menu to change various mod settings ( accessable through Situation Log )
+
+# Longform (goes in spoiler block)
+
+* **##** -- ## -_By ##_
