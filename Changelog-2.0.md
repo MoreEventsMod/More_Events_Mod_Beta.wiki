@@ -7,7 +7,7 @@
 - Added ## Event
 
 ## Crisis
-- Imported LEX (Late Game Hardmode Events initiated by the player - won´t happen randomly)
+- Imported LEX (Late Game Hardmode Events initiated by the player - won´t happen randomly - also customizable with our new options menu)
 
 # Improvements and Fixes
 - Demon Ship Anomaly
@@ -15,6 +15,7 @@
   - replaced ambient object with real science ship
   - added sounds (TODO)
 - Added Options Menu to change various mod settings ( accessable through Situation Log )
+- fixed various localisation problems (wrongly linked text strings)
 
 # Longform (goes in spoiler block)
 
