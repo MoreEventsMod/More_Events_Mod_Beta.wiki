@@ -21,7 +21,7 @@
 
 # Longform (goes in spoiler block)
 
-* **Borehole** -- ## -_By ViolentBeetle_
+* **Borehole** -- Somebody drilled a deep borehole on a barren planet -_By ViolentBeetle_
 
 * **##** -- ## -_By ##_
 
