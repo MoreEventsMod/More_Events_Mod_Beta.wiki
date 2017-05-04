@@ -16,6 +16,8 @@
   - added sounds
 - Orila Quest
   - replaced the old reward ship with a new model made by Frog (TODO)
+- Elusive Carcosa
+  - species traits of the reward options will no longer be applied randomly to randomly generated species
 - Added Options Menu to change various mod settings ( accessable through Situation Log ) (TODO)
 - fixed various localisation problems (wrongly linked text strings)
 
