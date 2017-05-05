@@ -15,6 +15,7 @@
   - replaced ambient object with real science ship
   - added sounds
 - Orila Quest
+  - changed spawnchance of this quest from 100% to 30%
   - replaced the old reward ship with a new model made by Frog (TODO)
 - Elusive Carcosa
   - species traits of the reward options will no longer be applied randomly to randomly generated species
