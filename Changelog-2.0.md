@@ -20,6 +20,7 @@
 - Elusive Carcosa
   - species traits of the reward options will no longer be applied randomly to randomly generated species
 - Added Options Menu to change various mod settings ( accessable through Situation Log ) (TODO)
+- Added graphical shieldeffects for planetary shield generators (TODO)
 - fixed various localisation problems (wrongly linked text strings)
 
 # Longform (goes in spoiler block)
