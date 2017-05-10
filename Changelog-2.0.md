@@ -2,6 +2,7 @@
 
 ## Anomalies
 - Added Borehole Anomaly
+- Added Stuck in Glacier Anomaly
 
 ## Events
 - Added ## Event
@@ -26,6 +27,7 @@
 # Longform (goes in spoiler block)
 
 * **Borehole** -- Somebody drilled a deep borehole on a barren planet -_By ViolentBeetle_
+* **Stuck in Glacier** -- Something is buried deep beneath the ice on a frozen planet -_By ViolentBeetle_
 
 * **##** -- ## -_By ##_
 
