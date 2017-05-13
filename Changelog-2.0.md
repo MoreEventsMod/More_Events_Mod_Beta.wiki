@@ -20,8 +20,19 @@
   - replaced the old reward ship with a new model made by Frog (TODO)
 - Elusive Carcosa
   - species traits of the reward options will no longer be applied randomly to randomly generated species
-- Added Options Menu to change various mod settings ( accessable through Situation Log ) (TODO)
-- Added graphical shieldeffects for planetary shield generators (TODO)
+- Added Options Menu to change various mod settings ( accessable through Situation Log )
+- Planetary Shield Generators
+  - Added graphical shieldeffects for planetary shield generators
+  - Changed vanilla planetary shield generator (which probably nobody ever used) values:
+    - running energy cost: 2
+    - provides 4 unity
+    - adds 300% base fortification value to the planet it is build on (up from 50%)
+    - adds 5% to planetwide happiness
+    - adds 5% to planetwide habitability
+    - short explanation why these values: 
+      - from a game point of view this was a dead technology that was not worth wasting a planetary tile with. Now it lasts a bit longer and adds some small boni to make it worthwhile
+      - from a rp point of view you have a big shield above your head protecting you, your family and friends (+unity & +happiness) most likely not only from evil aliens but also from dangerous radiation (+habitability)
+  - bombarding a planet to 0 health automatically ruins the planetary shield generator and therefore not giving a buff to the occupier (also turns of the graphical shield effect until repaired)
 - fixed various localisation problems (wrongly linked text strings)
 
 # Longform (goes in spoiler block)
