@@ -11,16 +11,6 @@
 - Imported LEX (Late Game Hardmode Events initiated by the player - won´t happen randomly - also customizable with our new options menu) (TODO)
 
 # Improvements and Fixes
-- Demon Ship Anomaly
-  - reworked the texts to improve readability
-  - replaced ambient object with real science ship
-  - added sounds
-- Orila Quest
-  - changed spawnchance of this quest from 100% to 30%
-  - replaced the old reward ship with a new model made by Frog (TODO)
-- Elusive Carcosa
-  - species traits of the reward options will no longer be applied randomly to randomly generated species
-- Added Options Menu to change various mod settings ( accessable through Situation Log )
 - Planetary Shield Generators
   - Added graphical shieldeffects for planetary shield generators
   - Changed vanilla planetary shield generator (which probably nobody ever used) values:
@@ -34,6 +24,18 @@
       - from a rp point of view you have a big shield above your head protecting you, your family and friends (+unity & +happiness) most likely not only from evil aliens but also from dangerous radiation (+habitability)
   - bombarding a planet to 0 health automatically ruins the planetary shield generator and therefore prevents giving a buff to the occupier (also turns of the graphical shield effect until repaired)
   - also you may be able to research an advanced planetary shield generator, if you fit the requirements (one of which is having surveyed an ancient shield world)
+- Demon Ship Anomaly
+  - reworked the texts to improve readability
+  - replaced ambient object with real science ship
+  - added sounds
+- Orila Quest
+  - changed spawnchance of this quest from 100% to 30%
+  - replaced the old reward ship with a new model made by Frog (TODO)
+- Elusive Carcosa
+  - species traits of the reward options will no longer be applied randomly to randomly generated species
+- Ancient Robots Colony Event
+  - fixed recapturing events not firing
+- Added Options Menu to change various mod settings ( accessable through Situation Log )
 - fixed various localisation problems (wrongly linked text strings)
 
 # Longform (goes in spoiler block)
