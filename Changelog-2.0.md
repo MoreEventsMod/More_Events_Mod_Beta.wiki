@@ -32,7 +32,7 @@
     - short explanation why these values: 
       - from a game point of view this was a dead technology that was not worth wasting a planetary tile with. Now it lasts a bit longer and adds some small boni to make it worthwhile
       - from a rp point of view you have a big shield above your head protecting you, your family and friends (+unity & +happiness) most likely not only from evil aliens but also from dangerous radiation (+habitability)
-  - bombarding a planet to 0 health automatically ruins the planetary shield generator and therefore not giving a buff to the occupier (also turns of the graphical shield effect until repaired)
+  - bombarding a planet to 0 health automatically ruins the planetary shield generator and therefore prevents giving a buff to the occupier (also turns of the graphical shield effect until repaired)
 - fixed various localisation problems (wrongly linked text strings)
 
 # Longform (goes in spoiler block)
