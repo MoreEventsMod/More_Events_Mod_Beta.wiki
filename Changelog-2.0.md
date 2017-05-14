@@ -38,6 +38,8 @@
 - Ancient Robots Colony Event
   - fixed recapturing events not firing
 - Added Options Menu to change various mod settings ( accessable through Situation Log )
+  - event chain is added on day 5
+  - currently contains options to (de-)activate our reworked shield worlds and the planetary shield effect of the planetary shield generators and a blank LEX menu (TODO change this message if Frog adds options)
 - fixed various localisation problems (wrongly linked text strings)
 
 # Longform (goes in spoiler block)
