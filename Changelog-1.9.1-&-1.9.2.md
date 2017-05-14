@@ -19,7 +19,6 @@
   - added sounds
 - Orila Quest
   - changed spawnchance of this quest from 100% to 30%
-  - replaced the old reward ship with a new model made by Frog (TODO)
   - Harilla has a special planetary shield now
   - the Halissos system has a ruined science nexus now (to prevent the building of a dyson sphere on the too big sun)
 - Elusive Carcosa
