@@ -13,6 +13,13 @@
 # Improvements and Fixes
 - Orila Quest
   - replaced the old reward ship with a new model made by Frog (TODO)
+- Paradise World modifier toggable (via MEM Options Menu) planetary modifier for ringworlds and gaia planets added. 
+  - Boni:
+    - 10% to happiness and pop growth
+    - 5% to every ressource production
+    - 25% to migration attraction
+  - Why? There was barely any incentive to terraform planets to gaia before. Every planet of your species' preference type would be just as good. Now ringworlds and gaia planets reward your high ressource investment in being slightly better then other planets.
+- Tomb world system spawning reworked and lowered the chance of a system being spawned nearby drastically
 
 # Longform (goes in spoiler block)
 
