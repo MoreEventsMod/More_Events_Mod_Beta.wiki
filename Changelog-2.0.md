@@ -25,6 +25,7 @@
 
 * **Borehole** -- Somebody drilled a deep borehole on a barren planet -_By ViolentBeetle_
 * **Stuck in Glacier** -- Something is buried deep beneath the ice on a frozen planet -_By ViolentBeetle_
+* **Food constructor** -- A piece of alien technology found and it is producing food for colonists. But what if it never stops? - _By ViolentBeetle_ (Not yet fully implemented, need special ship models)
 
 * **##** -- ## -_By ##_
 
