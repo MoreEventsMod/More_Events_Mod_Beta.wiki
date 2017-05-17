@@ -5,6 +5,7 @@
 - Added Stuck in Glacier Anomaly
 
 ## Events
+- Added Food Constructor event chain
 - Added ## Event
 
 ## Crisis
