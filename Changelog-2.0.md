@@ -6,6 +6,7 @@
 
 ## Events
 - Added Food Constructor event chain
+- Added Visitor event chain
 - Added ## Event
 
 ## Crisis
@@ -27,6 +28,7 @@
 * **Borehole** -- Somebody drilled a deep borehole on a barren planet -_By ViolentBeetle_
 * **Stuck in Glacier** -- Something is buried deep beneath the ice on a frozen planet -_By ViolentBeetle_
 * **Food constructor** -- A piece of alien technology found and it is producing food for colonists. But what if it never stops? - _By ViolentBeetle_ (Not yet fully implemented, need special ship models)
+* **Visitor** -- A small object of alien origin has crashed on a primitive world. Will you let natives keep it or take it for yourself?
 
 * **##** -- ## -_By ##_
 
