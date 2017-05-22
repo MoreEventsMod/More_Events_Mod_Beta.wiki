@@ -7,6 +7,7 @@
 ## Events
 - Added Food Constructor event chain
 - Added Visitor event chain
+- Added Hi There! event chain
 - Added ## Event
 
 ## Crisis
@@ -29,6 +30,7 @@
 * **Stuck in Glacier** -- Something is buried deep beneath the ice on a frozen planet -_By ViolentBeetle_
 * **Food constructor** -- A piece of alien technology found and it is producing food for colonists. But what if it never stops? - _By ViolentBeetle_ (Not yet fully implemented, need special ship models)
 * **Visitor** -- A small object of alien origin has crashed on a primitive world. Will you let natives keep it or take it for yourself?
+* **Hi there!** -- primitive civilization sent out a signal inviting aliens to visit. Will you visit them? - _By ViolentBeetle. Idea by Malthus_
 
 * **##** -- ## -_By ##_
 
