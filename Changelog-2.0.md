@@ -9,6 +9,7 @@
 - Added Visitor event chain
 - Added Hi There! event chain
 - Added Death World chain
+- Added Rogue Drone event
 - Added ## Event
 
 ## Crisis
@@ -35,6 +36,7 @@
 * **Visitor** -- A small object of alien origin has crashed on a primitive world. Will you let natives keep it or take it for yourself?
 * **Hi there!** -- primitive civilization sent out a signal inviting aliens to visit. Will you visit them? - _By ViolentBeetle. Idea by Malthus_
 * **Death World** -- Gaia world is far more dangerous than we anticipated - _By ViolentBeetle_
+* **Rogue Drone** -- a drone had gained sentience and escaped a hive mind. Will you welcome it? Experincing this from Hive Mind POV is currently WIP, but the rest works - _Idea and writing by Maria and CriticalDawn; Code by ViolentBeetle_
 
 * **##** -- ## -_By ##_
 
