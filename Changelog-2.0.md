@@ -14,12 +14,10 @@
 - Added Synthetic Sun chain
 - Added ## Event
 
-## Crisis
-- Imported LEX (Late Game Hardmode Events initiated by the player - won´t happen randomly - also customizable with our new options menu) (TODO)
-
 # Improvements and Fixes
 - Orila Quest
-  - replaced the old reward ship with a new model made by Frog (TODO)
+  - replaced the old reward ship with a new model made by Frog
+  - added followup quest
 - Paradise World modifier toggable (via MEM Options Menu) planetary modifier for ringworlds and gaia planets added. 
   - Boni:
     - 10% to happiness and pop growth
@@ -36,11 +34,11 @@
 * **Stuck in Glacier** -- Something is buried deep beneath the ice on a frozen planet -_By ViolentBeetle_
 * **Food constructor** -- A piece of alien technology found and it is producing food for colonists. But what if it never stops? - _By ViolentBeetle_ (Not yet fully implemented, need special ship models)
 * **Visitor** -- A small object of alien origin has crashed on a primitive world. Will you let natives keep it or take it for yourself?
-* **Hi there!** -- primitive civilization sent out a signal inviting aliens to visit. Will you visit them? - _By ViolentBeetle. Idea by Malthus_
-* **Death World** -- Gaia world is far more dangerous than we anticipated - _By ViolentBeetle_
-* **Rogue Drone** -- a drone had gained sentience and escaped a hive mind. Will you welcome it? - _Idea and writing by Maria and CriticalDawn; Code by ViolentBeetle_; Hive Mind texts by ViolentBeetle
-* **Primitive civilization events** -- short events describing internal troubles of primitive civilizations and reporting to observation post (Events included: One Small Step; Global Conflict chain; Religious development - 4 different religions; Plague chain; Devastating Terrorist Attack; Atomic Terror; Digital Disaster) - By _ViolentBeetle_
-* **Synthetic sun** -- This is no moon. It's an piece of ancient technology to make second sun for the planet
+* **Hi there!** -- A primitive civilization sent out a signal inviting aliens to visit. Will you visit them? - _By ViolentBeetle. Idea by Malthus_
+* **Death World** -- This Gaia world is far more dangerous than we anticipated - _By ViolentBeetle_
+* **Rogue Drone** -- A drone had gained sentience and escaped a hive mind. Will you welcome it? - _Idea and writing by Maria and CriticalDawn; Code by ViolentBeetle_; Hive Mind texts by ViolentBeetle
+* **Primitive civilization events** -- Short events describing internal troubles of primitive civilizations and reporting to observation post (Events included: One Small Step; Global Conflict chain; Religious development - 4 different religions; Plague chain; Devastating Terrorist Attack; Atomic Terror; Digital Disaster) - By _ViolentBeetle_
+* **Synthetic sun** -- This is no moon. It's a piece of ancient technology to create a second sun for the planet
 
 * **##** -- ## -_By ##_
 
