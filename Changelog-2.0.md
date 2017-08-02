@@ -9,7 +9,9 @@
 - Added Visitor event chain
 - Added Hi There! event chain
 - Added Death World chain
-- Added Rogue Drone event
+- Added Rogue Drone chain
+- Added short primitive civilizations events
+- Added Synthetic Sun chain
 - Added ## Event
 
 ## Crisis
@@ -28,7 +30,7 @@
 - Matrix Anomaly
   - fixed building disappearing on colonization
 
-# Longform (goes in spoiler block)
+# *Longform (goes in spoiler block)
 
 * **Borehole** -- Somebody drilled a deep borehole on a barren planet -_By ViolentBeetle_
 * **Stuck in Glacier** -- Something is buried deep beneath the ice on a frozen planet -_By ViolentBeetle_
@@ -36,7 +38,9 @@
 * **Visitor** -- A small object of alien origin has crashed on a primitive world. Will you let natives keep it or take it for yourself?
 * **Hi there!** -- primitive civilization sent out a signal inviting aliens to visit. Will you visit them? - _By ViolentBeetle. Idea by Malthus_
 * **Death World** -- Gaia world is far more dangerous than we anticipated - _By ViolentBeetle_
-* **Rogue Drone** -- a drone had gained sentience and escaped a hive mind. Will you welcome it? Experincing this from Hive Mind POV is currently WIP, but the rest works - _Idea and writing by Maria and CriticalDawn; Code by ViolentBeetle_
+* **Rogue Drone** -- a drone had gained sentience and escaped a hive mind. Will you welcome it? - _Idea and writing by Maria and CriticalDawn; Code by ViolentBeetle_; Hive Mind texts by ViolentBeetle
+* **Primitive civilization events** -- short events describing internal troubles of primitive civilizations and reporting to observation post (Events included: One Small Step; Global Conflict chain; Religious development - 4 different religions; Plague chain; Devastating Terrorist Attack; Atomic Terror; Digital Disaster) - By _ViolentBeetle_
+* **Synthetic sun** -- This is no moon. It's an piece of ancient technology to make second sun for the planet
 
 * **##** -- ## -_By ##_
 
