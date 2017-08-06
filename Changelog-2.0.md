@@ -3,6 +3,7 @@
 ## Anomalies
 - Added Borehole Anomaly
 - Added Stuck in Glacier Anomaly
+- Added Pioneer (Possible Small Craft) anomaly
 
 ## Events
 - Added Food Constructor event chain
@@ -12,6 +13,7 @@
 - Added Rogue Drone chain
 - Added short primitive civilizations events
 - Added Synthetic Sun chain
+
 - Added ## Event
 
 # Improvements and Fixes
@@ -38,7 +40,8 @@
 * **Death World** -- This Gaia world is far more dangerous than we anticipated - _By ViolentBeetle_
 * **Rogue Drone** -- A drone had gained sentience and escaped a hive mind. Will you welcome it? - _Idea and writing by Maria and CriticalDawn; Code by ViolentBeetle_; Hive Mind texts by ViolentBeetle
 * **Primitive civilization events** -- Short events describing internal troubles of primitive civilizations and reporting to observation post (Events included: One Small Step; Global Conflict chain; Religious development - 4 different religions; Plague chain; Devastating Terrorist Attack; Atomic Terror; Digital Disaster) - By _ViolentBeetle_
-* **Synthetic sun** -- This is no moon. It's a piece of ancient technology to create a second sun for the planet
+* **Synthetic sun** -- This is no moon. It's a piece of ancient technology to create a second sun for the planet - By _ViolentBeetle_
+* **Pioneer** -- Small craft carrying a mysterious plaque is caught in sun's gravity. - Writing by _ViolentBeetle_, code by _Rahorus_
 
 * **##** -- ## -_By ##_
 
