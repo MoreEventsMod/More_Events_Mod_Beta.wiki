@@ -4,6 +4,7 @@
 - Added Borehole Anomaly
 - Added Stuck in Glacier Anomaly
 - Added Pioneer (Possible Small Craft) anomaly
+- Added Left for Dead (Among the Ashes) anomaly
 
 ## Events
 - Added Food Constructor event chain
