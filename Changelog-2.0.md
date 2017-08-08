@@ -5,6 +5,7 @@
 - Added Stuck in Glacier Anomaly
 - Added Pioneer (Possible Small Craft) anomaly
 - Added Left for Dead (Among the Ashes) anomaly
+- Added Nanobot Room (Unique Mining Outpost) anomaly
 
 ## Events
 - Added Food Constructor event chain
@@ -44,6 +45,7 @@
 * **Synthetic sun** -- This is no moon. It's a piece of ancient technology to create a second sun for the planet - By _ViolentBeetle_
 * **Pioneer** -- Small craft carrying a mysterious plaque is caught in sun's gravity. - Writing by _ViolentBeetle_, code by _Rahorus_
 * **Left for Dead** -- An ancient downed corvette appears to still be manned by a single lifeform. - Writing by _Renegade404_, _tzerrell_, and _Elimdur_. Code by _Rahorus_, with significant help from _ViolentBeetle_
+* **Nanobot Room** -- An 'abandoned' mining outpost is still manned by the creator's nanobots. - Idea by _tzerrell_. Writing and Code by _Rahorus_
 
 * **##** -- ## -_By ##_
 
