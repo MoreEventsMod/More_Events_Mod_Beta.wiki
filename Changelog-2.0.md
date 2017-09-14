@@ -11,10 +11,10 @@
 - Added Food Constructor event chain
 - Added Visitor event chain
 - Added Hi There! event chain
-- Added Death World chain
+- Added Death World chain - Not in Dev, not entirely operational
 - Added Rogue Drone chain
 - Added short primitive civilizations events
-- Added Synthetic Sun chain
+- Added Synthetic Sun chain - graphic is glitchy
 
 - Added ## Event
 
