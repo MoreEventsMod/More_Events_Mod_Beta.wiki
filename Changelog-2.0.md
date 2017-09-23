@@ -15,6 +15,7 @@
 - Added Rogue Drone chain
 - Added short primitive civilizations events
 - Added Synthetic Sun chain - graphic is glitchy
+- Added Crystal Attack Event
 
 - Added ## Event
 
@@ -24,13 +25,15 @@
   - added followup quest
 - Paradise World modifier toggable (via MEM Options Menu) planetary modifier for ringworlds and gaia planets added. 
   - Boni:
-    - 10% to happiness and pop growth
+    - 5% to happiness (additional to gaia 5% bonus adding up to planned 10% for gaia and 5% for ringworld)
+    - 10% to pop growth
     - 5% to every ressource production
     - 25% to migration attraction
   - Why? There was barely any incentive to terraform planets to gaia before. Every planet of your species' preference type would be just as good. Now ringworlds and gaia planets reward your high ressource investment in being slightly better than other planets.
 - Tomb world system spawning reworked and lowered the chance of a system being spawned nearby drastically
 - Matrix Anomaly
   - fixed building disappearing on colonization
+- hopefully fixed misplaced undeletable shield objects (needs confirmation with enough playtesting)
 
 # *Longform (goes in spoiler block)
 
@@ -46,6 +49,7 @@
 * **Pioneer** -- Small craft carrying a mysterious plaque is caught in sun's gravity. - Writing by _ViolentBeetle_, code by _Rahorus_
 * **Left for Dead** -- An ancient downed corvette appears to still be manned by a single lifeform. - Writing by _Renegade404_, _tzerrell_, and _Elimdur_. Code by _Rahorus_, with significant help from _ViolentBeetle_
 * **Nanobot Room** -- An 'abandoned' mining outpost is still manned by the creator's nanobots. - Idea by _tzerrell_. Writing and Code by _Rahorus_
+* **Crystal Attack** -- A giant crystal is moving towards one of our colonies. Every attempt to communicate was met with aggression. -_By Malthus_
 
 * **##** -- ## -_By ##_
 
