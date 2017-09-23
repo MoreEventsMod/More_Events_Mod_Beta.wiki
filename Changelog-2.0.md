@@ -34,6 +34,7 @@
 - Matrix Anomaly
   - fixed building disappearing on colonization
 - hopefully fixed misplaced undeletable shield objects (needs confirmation with enough playtesting)
+- added a version check to inform the player when loading up a game that was started with either an older version of MEM or without it.
 
 # *Longform (goes in spoiler block)
 
