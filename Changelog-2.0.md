@@ -17,6 +17,7 @@
 - Orila Quest
   - replaced the old reward ship with a new model made by Frog
   - added followup quest
+- added new entry in the MEM Options Menu for spawning Orila ships to play around with them, as it will still take quite some time before the events for them will be implemented
 - Paradise World modifier toggable (via MEM Options Menu) planetary modifier for ringworlds and gaia planets added. 
   - Boni:
     - 5% to happiness (additional to gaia 5% bonus adding up to planned 10% for gaia and 5% for ringworld)
