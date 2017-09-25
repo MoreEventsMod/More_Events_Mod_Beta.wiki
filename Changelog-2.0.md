@@ -3,13 +3,15 @@
 ## Anomalies
 - Added Borehole Anomaly
 - Added Stuck in Glacier Anomaly
+- Added Premature Ageing Anomaly
 
 ## Events
 - Added Food Constructor event chain
 - Added Visitor event chain
 - Added Hi There! event chain
 - Added short primitive civilizations events
-- Added Crystal Attack Event
+- Added Crystal Attack event
+- Added Under Blanket event chain
 
 - Added ## Event
 
@@ -41,6 +43,8 @@
 * **Death World** -- This Gaia world is far more dangerous than we anticipated - _By ViolentBeetle_
 * **Primitive civilization events** -- Short events describing internal troubles of primitive civilizations and reporting to observation post (Events included: One Small Step; Global Conflict chain; Religious development - 4 different religions; Plague chain; Devastating Terrorist Attack; Atomic Terror; Digital Disaster) - By _ViolentBeetle_
 * **Crystal Attack** -- A giant crystal is moving towards one of our colonies. Every attempt to communicate was met with aggression. -_By Malthus_
+* **Under Blanket** -- Mysterious activity detected underground on your new colony. - Writing by _GoldMath_, code by _Tuttu_
+* **Premature Ageing** -- the star appears to be older than it should be - Writing by _ViolentBeetle_, code by _Tuttu_
 
 * **##** -- ## -_By ##_
 
