@@ -12,6 +12,7 @@
 - Added short primitive civilizations events
 - Added Crystal Attack event
 - Added Under Blanket event chain
+- Added Legacy of the Carcharorion event chain
 
 - Added ## Event
 
@@ -45,6 +46,7 @@
 * **Crystal Attack** -- A giant crystal is moving towards one of our colonies. Every attempt to communicate was met with aggression. -_By Malthus_
 * **Under Blanket** -- Mysterious activity detected underground on your new colony. - Writing by _GoldMath_, code by _Tuttu_
 * **Premature Ageing** -- the star appears to be older than it should be - Writing by _ViolentBeetle_, code by _Tuttu_
+* **Legacy of the Carcharorion** -- follow the trail of an ancient species and find out why did they abduct your ancestors. - By _ViolentBeetle_
 
 * **##** -- ## -_By ##_
 
