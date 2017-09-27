@@ -13,6 +13,7 @@
 - Added ## Event
 
 # Improvements and Fixes
+- Removed duplicating Point of Interest in Hi There! (Valin Prime) event
 
 # *Longform (goes in spoiler block)
 
