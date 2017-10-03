@@ -14,3 +14,4 @@
 # Changelog 2.0.3
 # Improvements and Fixes
 - fixed Orila Leviathan problems
+- Reesan fleet power should now be more appropriate. 
