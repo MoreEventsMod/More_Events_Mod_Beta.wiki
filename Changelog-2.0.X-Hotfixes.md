@@ -14,4 +14,4 @@
 # Changelog 2.0.3
 # Improvements and Fixes
 - fixed Orila Leviathan problems
-- Reesan fleet power should now be more appropriate. 
+- Reesan fleet power should now be more appropriate. The first marker should also no longer appear in systems where player has ships and planets. If this doesn't actually solve the mystery of missing project, it should at least improve the flow.
