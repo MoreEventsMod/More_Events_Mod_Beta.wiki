@@ -14,4 +14,4 @@
 # Changelog 2.0.3
 # Improvements and Fixes
 - fixed Orila Leviathan problems
-- Reesan fleet power should now be more appropriate. The first marker should also no longer appear in systems where player has ships and planets. If this doesn't actually solve the mystery of missing project, it should at least improve the flow.
+- Food construct event rework. Only triggers in quarter of all games, 50 years passed minimum. Defence fleet receives debuffs and buffs to better match player's current fleet power.
