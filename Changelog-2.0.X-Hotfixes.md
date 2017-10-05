@@ -14,4 +14,4 @@
 # Changelog 2.0.3
 # Improvements and Fixes
 - fixed Orila Leviathan problems
-- Food construct event rework. Only triggers in quarter of all games, 50 years passed minimum. Defence fleet receives debuffs and buffs to better match player's current fleet power.
+- Food construct event now only triggers in quarter of all games, 50 years into game minimum. Defence fleet receives debuffs and buffs to better match player's current fleet power. First point of interest should not spawn into system where player owns ships or planets, which may or may not fix the failing trigger, but should improve event's flow.
