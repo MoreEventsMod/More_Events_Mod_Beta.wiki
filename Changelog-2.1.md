@@ -9,6 +9,7 @@
 - Added Death World chain - Not in Dev, not entirely operational
 - Added Rogue Drone chain
 - Added Synthetic Sun chain - graphic is glitchy
+- Added "Lunar Age" system and associated events
 
 - Added ## Event
 
@@ -23,6 +24,7 @@
 * **Pioneer** -- Small craft carrying a mysterious plaque is caught in sun's gravity. - Writing by _ViolentBeetle_, code by _Rahorus_
 * **Left for Dead** -- An ancient downed corvette appears to still be manned by a single lifeform. - Writing by _Renegade404_, _tzerrell_, and _Elimdur_. Code by _Rahorus_, with significant help from _ViolentBeetle_
 * **Nanobot Room** -- An 'abandoned' mining outpost is still manned by the creator's nanobots. - Idea by _tzerrell_. Writing and Code by _Rahorus_
+* **Lunar Age** -- Primitives had colonized their moon - by _ViolentBeetle_
 
 * **##** -- ## -_By ##_
 
