@@ -9,7 +9,7 @@
 - Added Death World chain - Not in Dev, not entirely operational
 - Added Rogue Drone chain
 - Added Synthetic Sun chain - graphic is glitchy
-- Added "Lunar Age" system and associated events
+- **Added "Lunar Age" system and associated events**
 
 - Added ## Event
 
