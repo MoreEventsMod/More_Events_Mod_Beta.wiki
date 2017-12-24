@@ -1,9 +1,9 @@
 # Additions
 
 ## Anomalies
-- Added Pioneer (Possible Small Craft) anomaly
-- Added Left for Dead (Among the Ashes) anomaly
-- Added Nanobot Room (Unique Mining Outpost) anomaly
+- **Added Pioneer (Possible Small Craft) anomaly**
+- **Added Left for Dead (Among the Ashes) anomaly**
+- **Added Nanobot Room (Unique Mining Outpost) anomaly**
 
 ## Events
 - Added Death World chain - Not in Dev, not entirely operational
