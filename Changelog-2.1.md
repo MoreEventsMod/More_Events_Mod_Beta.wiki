@@ -14,7 +14,7 @@
 - Added ## Event
 
 # Improvements and Fixes
-- Removed duplicating Point of Interest in Hi There! (Valin Prime) event
+- Increased distance between systems and created a fallback for the case if someone else destroys the final boss fleet
 
 # *Longform (goes in spoiler block)
 
