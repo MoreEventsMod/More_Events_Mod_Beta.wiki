@@ -9,7 +9,7 @@ Typically this will be most but not all content in the `dev` branch. By announci
 Take a look at the issue tracker, particularly the "Next Beta" and/or "Next Stable" milestones, for any outstanding issues that would affect the next release. Determine whether the associated content will be fixed, removed, or ignored.
 
 ### Create Release Notes & Changelog
-Our releases are accompanied by both release notes and a changelog. These have generally been written by Malthus & Tuttu. Looking through closed issues and the commit history can be helpful in creating a changelog.
+Our releases are accompanied by both release notes and a changelog. These have generally been written by Malthus & Tuttu. Looking through closed issues and the commit history can be helpful in creating a changelog. UPDATE Version check event.
 
 ### Update contributors
 Check who the coders, writers, translators, etc were for everything in the changelog. Make sure all team members appear in the team member list, and make sure anyone not in the team who added an idea we used gets added to that list.
