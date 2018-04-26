@@ -1,6 +1,7 @@
 # Additions
 
 ## Anomalies
+- Added Fickle Planet anomaly
 
 ## Events
 
@@ -11,3 +12,4 @@
 - Fixed a few more instances of event leaders trying to spawn at absurdly high level
 
 # Longform
+- Fickle Planet - this toxic world might be more than it seems.
