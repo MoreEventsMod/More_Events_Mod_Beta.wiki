@@ -2,6 +2,7 @@
 
 ## Anomalies
 - Added Fickle Planet anomaly
+- Added Fuel Leak anomaly
 
 ## Events
 
@@ -13,3 +14,4 @@
 
 # Longform
 - Fickle Planet - this toxic world might be more than it seems.
+- Fuel Leak - There's a cloud of highly potent starship fuel floating around
