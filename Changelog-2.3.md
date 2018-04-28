@@ -5,6 +5,7 @@
 - Added Fuel Leak anomaly
 
 ## Events
+- Added "Colony Ship" event chain
 
 # Fixes and Improvements
 - Improved conditions for the Dead Star anomaly
@@ -15,3 +16,4 @@
 # Longform
 - Fickle Planet - this toxic world might be more than it seems.
 - Fuel Leak - There's a cloud of highly potent starship fuel floating around
+- Colony Ship (Proximity Alert) - A pre-FTL ship has entered one of our system. What could its intentions be?
