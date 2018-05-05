@@ -2,7 +2,7 @@
 - **Stuck in Glacier**: A small object is found within a glacier on a frozen planet - _by ViolentBeetle_
 - **Abandoned Mecha**: Unusual structures are found on a tomb world - _Idea and writing by ForeDaMole; Code by LamilLerran_
 - **Unusual Structure**: A large complex of strange rock formations is located near the planet's equator - _Idea and writing by ForeDaMole; Code by LamilLerran_
-- **Ancient Graveyard**: An odd pattern is detected on the surface of a barren world - -Idea by ViolentBeetle Code by BLimmie (Oppen_heimer)_
+- **Ancient Graveyard**: An odd pattern is detected on the surface of a barren world - _Idea by ViolentBeetle Code by BLimmie (Oppen_heimer)_
 - **Ancient Satellite**: A large object of unknown origin is detected near the star - _Writing and idea by ForeMole; Code by LamilLerran_
 - **Computer Asteroid**: The asteroid appears to be composed of a single complex computer system - _Idea and writing by shockedsystem; Original Code by asnys; Code adapted by Traditum_
 - **Derelict Structure**: There's a structure on asteroid's surface - _Credits not found_
