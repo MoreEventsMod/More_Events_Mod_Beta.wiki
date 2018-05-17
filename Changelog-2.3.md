@@ -4,6 +4,7 @@
 - Added Fickle Planet anomaly
 - Added Fuel Leak anomaly
 - Added Frozen Ruins anomaly and associated event chain
+- Added Cracked anomaly
 
 ## Events
 - Added "Colony Ship" event chain
@@ -21,3 +22,4 @@
 - Colony Ship (Proximity Alert) - A pre-FTL ship has entered one of our system. What could its intentions be?
 - Synthetic Sun - your colony's moon is more than meets the eyes
 - Frozen Ruins - this frozen planet appears to once have supported life
+- Cracked - mysterious force has cracked this asteroid... from inside.
