@@ -15,6 +15,7 @@
 - Fixed Solar Riches anomaly failing to fire under certain conditions
 - Fixed "Space Race cancelled due to war" event to actually cancel the race and to realize that race is over
 - Fixed a few more instances of event leaders trying to spawn at absurdly high level
+- Visitor/Impact Event chain - fixed incorrect trigger causing pre-industrial primitives to be treated as post-industrial in one of the paths
 
 # Longform
 - Fickle Planet - this toxic world might be more than it seems.
