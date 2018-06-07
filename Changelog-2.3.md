@@ -10,6 +10,7 @@
   - when having connected both pieces the ship has to be send to the players home system, the chain continues with an mtth event similar to the ones before
 - added locators to the "Hi There!" chain
 - added locators to the "Starship Graveyard" event
+- reenabled accidently disabled anomalies
 
 ## Longform
 - Native Problem: Someone is attacking colonists on our new planet
