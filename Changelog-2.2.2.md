@@ -10,7 +10,7 @@
 - Added "Colony Ship" event chain
 - Added "Synthetic Sun" event chain
 
-# Fixes and Improvements
+## Fixes and Improvements
 - Improved conditions for the Dead Star anomaly
 - Fixed Solar Riches anomaly failing to fire under certain conditions
 - Fixed "Space Race cancelled due to war" event to actually cancel the race and to realize that race is over
