@@ -1,5 +1,3 @@
-(Are we actually numbering versions anywhere?)
-
 # Additions
 
 ## Events
