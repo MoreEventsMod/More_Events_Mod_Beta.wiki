@@ -12,7 +12,7 @@
 - added locators to the "Starship Graveyard" event
 - reenabled accidently disabled anomalies
 - the options menu is now accessable through the edicts screen instead of the sitlog
-- planetary shield genrators
+- planetary shield generators
   - now get a garrison of one defensive army
   - the improved version technology is now always accessable but gets a higher chance to appear after having surveyed a shield world
 
