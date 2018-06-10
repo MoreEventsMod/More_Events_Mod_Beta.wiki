@@ -11,6 +11,7 @@
 - added locators to the "Hi There!" chain
 - added locators to the "Starship Graveyard" event
 - reenabled accidently disabled anomalies
+- the options menu is now accessable through the edicts screen instead of the sitlog
 
 ## Longform
 - Native Problem: Someone is attacking colonists on our new planet
