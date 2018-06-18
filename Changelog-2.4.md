@@ -5,6 +5,7 @@
 ## Events
 - 
 # Fixes and Improvements
+- Added new event pictures created by Ostninjan to the Pilgrimage and Lunar Age event chains, amongst others.
 - Fixed Under the Blanket so it doesn't spawn on Habitats and Ringworlds.
 - Added global flag on game start "mem_more_events_mod" in case another mod wants to check for this mod's presence
 - Prevented Lunar Age civilisation from spawning as a bunch of very life-like robots
