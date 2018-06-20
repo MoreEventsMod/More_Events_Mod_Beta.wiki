@@ -11,5 +11,6 @@
 - Prevented Lunar Age civilisation from spawning as a bunch of very life-like robots
 - Corrected some language issues in Last of the Carcharorion
 - Corrected some locators in Sleepers
+- Improved planet selection for "Legacy of the Carcharorion"-related projects
 # Longform
 - **Towers in the Mist** - unusual formations are found on toxic world
