@@ -3,7 +3,7 @@
 ## Anomalies
 - Added Towers in the Mist anomaly
 ## Events
-- 
+- Added Black Site event chain
 # Fixes and Improvements
 - Added new event pictures created by Ostninjan to the Pilgrimage and Lunar Age event chains, amongst others.
 - Fixed Under the Blanket so it doesn't spawn on Habitats and Ringworlds.
@@ -14,3 +14,4 @@
 - Improved planet selection for "Legacy of the Carcharorion"-related projects
 # Longform
 - **Towers in the Mist** - unusual formations are found on toxic world
+- **Black Site** - Fallen Empire wants to establish a secret facility within your borders
