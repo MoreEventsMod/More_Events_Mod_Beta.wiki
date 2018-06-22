@@ -9,7 +9,7 @@
 - Fixed Under the Blanket so it doesn't spawn on Habitats and Ringworlds.
 - Added global flag on game start "mem_more_events_mod" in case another mod wants to check for this mod's presence
 - Prevented Lunar Age civilisation from spawning as a bunch of very life-like robots
-- Corrected some language issues in Last of the Carcharorion
+- Proof read a large number of events and event chains (about 20, including Last of the Carcharorion and Food Constructors), correcting various language issues.
 - Corrected some locators in Sleepers
 - Improved planet selection for "Legacy of the Carcharorion"-related projects
 # Longform
