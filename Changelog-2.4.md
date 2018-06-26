@@ -12,7 +12,7 @@
 - Proof read a large number of events and event chains (about 20, including Last of the Carcharorion and Food Constructors), correcting various language issues.
 - Corrected some locators in Sleepers
 - Improved planet selection for "Legacy of the Carcharorion"-related projects
-- disabled "demon ship anomaly" and "elusive carcosa event chain" for hiveminds and machine empires
+- disabled "demon ship anomaly", "lava fortress anomaly" and "elusive carcosa event chain" for hiveminds and machine empires
 # Longform
 - **Towers in the Mist** - unusual formations are found on toxic world
 - **Black Site** - Fallen Empire wants to establish a secret facility within your borders
