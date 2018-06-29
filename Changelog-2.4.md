@@ -13,6 +13,9 @@
 - Corrected some locators in Sleepers
 - Improved planet selection for "Legacy of the Carcharorion"-related projects
 - disabled "demon ship anomaly", "lava fortress anomaly" and "elusive carcosa event chain" for hiveminds and machine empires
+- Fixed message in Colony Ship event chain incorrectly referring player's empire instead of primitive civilisation.
+- Lunar Age system's spawn chance now scales with galaxy's size
+
 # Longform
 - **Towers in the Mist** - unusual formations are found on toxic world
 - **Black Site** - Fallen Empire wants to establish a secret facility within your borders
