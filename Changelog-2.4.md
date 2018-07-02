@@ -15,6 +15,7 @@
 - disabled "demon ship anomaly", "lava fortress anomaly" and "elusive carcosa event chain" for hiveminds and machine empires
 - Fixed message in Colony Ship event chain incorrectly referring player's empire instead of primitive civilisation.
 - Lunar Age system's spawn chance now scales with galaxy's size
+- Fixed missing event on timing out Death World projects, resulting in chain getting stuck in limbo if player got lazy
 
 # Longform
 - **Towers in the Mist** - unusual formations are found on toxic world
