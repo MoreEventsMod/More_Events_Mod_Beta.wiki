@@ -2,11 +2,13 @@
 
 ## Anomalies
 - Added Towers in the Mist anomaly
+
 ## Events
 - Added Black Site event chain
+
 # Fixes and Improvements
 - Added new event pictures created by Ostninjan to the Pilgrimage and Lunar Age event chains, amongst others.
-- Fixed Under the Blanket so it doesn't spawn on Habitats and Ringworlds.
+- Fixed Under the Blanket and Accelerated Evolution so thes don't spawn on Habitats and Ringworlds.
 - Added global flag on game start "mem_more_events_mod" in case another mod wants to check for this mod's presence
 - Prevented Lunar Age civilisation from spawning as a bunch of very life-like robots
 - Proof read a large number of events and event chains (about 20, including Last of the Carcharorion and Food Constructors), correcting various language issues.
