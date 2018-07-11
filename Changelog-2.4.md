@@ -21,5 +21,5 @@
 - Set stance of "Far Horizon" of the demon ship event to passive to prevent message spam should hostiles enter the system
 
 # Longform
-- **Towers in the Mist** - unusual formations are found on toxic world
-- **Black Site** - Fallen Empire wants to establish a secret facility within your borders
+- **Towers in the Mist** - unusual formations are found on a toxic world.
+- **Black Site** - A Fallen Empire wants to establish a secretive facility within your borders.
