@@ -18,7 +18,7 @@
 - Fixed message in Colony Ship event chain incorrectly referring player's empire instead of primitive civilisation.
 - Lunar Age system's spawn chance now scales with galaxy's size
 - Fixed missing event on timing out Death World projects, resulting in chain getting stuck in limbo if player got lazy
-- set stance of "Far Horizon" to passive to prevent message spam should hostiles enter the system
+- Set stance of "Far Horizon" of the demon ship event to passive to prevent message spam should hostiles enter the system
 
 # Longform
 - **Towers in the Mist** - unusual formations are found on toxic world
