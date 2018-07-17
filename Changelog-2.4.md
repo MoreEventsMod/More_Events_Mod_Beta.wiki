@@ -21,6 +21,7 @@
 - Set stance of "Far Horizon" of the demon ship event to passive to prevent message spam should hostiles enter the system
 - Vaitral System no longer randomly spawns with ice and crystal asteroids
 - Reduced number of ships in "Carcharorion ghosts" fleets to make them more appropriate for early-mid game. No more reason-defying doomstacks.
+- Fixed an oversight in "Colony Ship" event causing it to appear way more often than it should.
 
 # Longform
 - **Towers in the Mist** - unusual formations are found on a toxic world.
