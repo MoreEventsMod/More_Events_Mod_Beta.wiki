@@ -5,6 +5,10 @@
 
 ## Events
 - Added Black Site event chain
+- Added an new possible follow-up on Vanilla "Rock Brain" anomaly
+
+## Special Systems
+- Added "War Games" system and associated events
 
 # Fixes and Improvements
 - Added new event pictures created by Ostninjan to the Pilgrimage and Lunar Age event chains, amongst others.
@@ -29,3 +33,5 @@
 # Longform
 - **Towers in the Mist** - unusual formations are found on a toxic world.
 - **Black Site** - A Fallen Empire wants to establish a secretive facility within your borders.
+- **Rock Brain II: Electric Boogalo** - One of your scientists has an idea on what to do with the rock brain.
+- **War Games** - a system filled with militarist primitives and debris fields. Name is randomized, but you'll know when you see it
