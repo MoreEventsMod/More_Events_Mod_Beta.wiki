@@ -17,11 +17,14 @@
 - disabled "demon ship anomaly", "lava fortress anomaly" and "elusive carcosa event chain" for hiveminds and machine empires
 - Fixed message in Colony Ship event chain incorrectly referring player's empire instead of primitive civilisation.
 - Lunar Age system's spawn chance now scales with galaxy's size
+- Lunar Age's text tweaked to better match post-2.0 FTL
 - Fixed missing event on timing out Death World projects, resulting in chain getting stuck in limbo if player got lazy
 - Set stance of "Far Horizon" of the demon ship event to passive to prevent message spam should hostiles enter the system
 - Vaitral System no longer randomly spawns with ice and crystal asteroids
 - Reduced number of ships in "Carcharorion ghosts" fleets to make them more appropriate for early-mid game. No more reason-defying doomstacks.
 - Fixed an oversight in "Colony Ship" event causing it to appear way more often than it should.
+- Removed a number of invalid characters
+- Fixed various coding syntax errors and misplaced references thanks to Dayshine
 
 # Longform
 - **Towers in the Mist** - unusual formations are found on a toxic world.
