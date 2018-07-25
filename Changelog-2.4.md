@@ -30,6 +30,7 @@
 - Fixed an oversight in "Colony Ship" event causing it to appear way more often than it should.
 - Removed a number of invalid characters
 - Fixed various coding syntax errors and misplaced references thanks to Dayshine
+- Imperialist Intimidation should no longer trigger between vassal and overlord
 
 # Longform
 - **Towers in the Mist** - unusual formations are found on a toxic world.
