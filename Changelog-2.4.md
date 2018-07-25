@@ -2,6 +2,7 @@
 
 ## Anomalies
 - Added Towers in the Mist anomaly
+- Added Defying Gravity anomaly
 
 ## Events
 - Added Black Site event chain
@@ -35,3 +36,4 @@
 - **Black Site** - A Fallen Empire wants to establish a secretive facility within your borders.
 - **Rock Brain II: Electric Boogalo** - One of your scientists has an idea on what to do with the rock brain.
 - **War Games** - a system filled with militarist primitives and debris fields. Name is randomized, but you'll know when you see it
+- **Defying Gravity** - an object is suspended above the planet
