@@ -12,6 +12,8 @@
 
 ## Special Systems
 - Added "War Games" system and associated events
+- Added a unique system featuring an abandoned habitat
+- Added a system with unique primitive civilisation and associated "Ark" event chain
 
 # Fixes and Improvements
 - Added new event pictures created by Ostninjan to the Pilgrimage and Lunar Age event chains, amongst others.
@@ -41,3 +43,5 @@
 - **War Games** - a system filled with militarist primitives and debris fields. Name is randomized, but you'll know when you see it
 - **Defying Gravity** - an object is suspended above the planet
 - **Primitive Civil War** - A young emperor faces opposition to his reforms.
+- **Abandoned Habitat** - new special system is added, featuring an abandoned habitat and something extra. Name of the system is randomized, but you'll know when you see it.
+- **The Ark** - a primitive civilization's homeworld is orbited by a space station, technology centuries ahead of what they have, and centuries behind any interstellar empire. Name of the system is randomized and event is triggered by observing or conqering the planet
