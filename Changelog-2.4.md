@@ -8,6 +8,7 @@
 - Added Black Site event chain
 - Added an new possible follow-up on Vanilla "Rock Brain" anomaly
 - Added Primitive Civil War Observation Post Event
+- Added two rare events for interactions with Fallen Empires
 
 ## Special Systems
 - Added "War Games" system and associated events
@@ -17,7 +18,7 @@
 - Fixed Under the Blanket and Accelerated Evolution so thes don't spawn on Habitats and Ringworlds.
 - Added global flag on game start "mem_more_events_mod" in case another mod wants to check for this mod's presence
 - Prevented Lunar Age civilisation from spawning as a bunch of very life-like robots
-- Proof read a large number of events and event chains (about 20, including Last of the Carcharorion and Food Constructors), correcting various language issues.
+- Proofread a large number of events and event chains (more than half the mod's events), correcting various linguistic issues and improving the writing quality where possible.
 - Corrected some locators in Sleepers
 - Improved planet selection for "Legacy of the Carcharorion"-related projects
 - disabled "demon ship anomaly", "lava fortress anomaly" and "elusive carcosa event chain" for hiveminds and machine empires
