@@ -44,4 +44,4 @@
 - **Defying Gravity** - an object is suspended above the planet
 - **Primitive Civil War** - A young emperor faces opposition to his reforms.
 - **Abandoned Habitat** - new special system is added, featuring an abandoned habitat and something extra. Name of the system is randomized, but you'll know when you see it.
-- **The Ark** - a primitive civilization's homeworld is orbited by a space station, technology centuries ahead of what they have, and centuries behind any interstellar empire. Name of the system is randomized and event is triggered by observing or conqering the planet
+- **The Ark** - a primitive civilization's homeworld is orbited by a space station, technology centuries ahead of what they have, and centuries behind any interstellar empire. Name of the system is randomized and event is triggered by observing or conquering the planet (Assuming AI won't finish it first)
