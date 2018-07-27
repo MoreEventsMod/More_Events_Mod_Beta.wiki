@@ -35,6 +35,7 @@
 - Removed a number of invalid characters
 - Fixed various coding syntax errors and misplaced references thanks to Dayshine
 - Imperialist Intimidation should no longer trigger between vassal and overlord
+- Fixed testing value being left behind for rogue drone, causing it to trigger the moment eligible empires make contact
 
 # Longform
 - **Towers in the Mist** - unusual formations are found on a toxic world.
