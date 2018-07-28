@@ -14,6 +14,7 @@
 - Added "War Games" system and associated events
 - Added a unique system featuring an abandoned habitat
 - Added a system with unique primitive civilisation and associated "Ark" event chain
+- Added Rubicon system and associated events
 
 # Fixes and Improvements
 - Added new event pictures created by Ostninjan to the Pilgrimage and Lunar Age event chains, amongst others.
@@ -48,3 +49,4 @@
 - **The Ark** - a primitive civilization's homeworld is orbited by a space station, technology centuries ahead of what they have, and centuries behind any interstellar empire. Name of the system is randomized and event is triggered by observing or conquering the planet (Assuming AI won't finish it first)
 - **Escapee of a Fallen Empire** - a scientist belonging to one of your pops that was surrendered to live in a fallen empire escapes. Unfortunately, they may be slightly insane and the Fallen Empire might not be happy with you for taking them in.
 - **Seeking the Help of the Ancients** - your ruler is dying of a rare, incurable disease. You can ask the Ancients for help... if you dare.
+- **Rubicon** - An ancient battlefield filled with drones still guarding it. Defend the drones to claim a valuable reward
