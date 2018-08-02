@@ -3,6 +3,7 @@
 ## Anomalies
 - Added Towers in the Mist anomaly
 - Added Defying Gravity anomaly
+- Added Remnants of a Civilisation anomaly + follow-up events
 
 ## Events
 - Added Black Site event chain
@@ -50,3 +51,4 @@
 - **Escapee of a Fallen Empire** - a scientist belonging to one of your pops that was surrendered to live in a fallen empire escapes. Unfortunately, they may be slightly insane and the Fallen Empire might not be happy with you for taking them in.
 - **Seeking the Help of the Ancients** - your ruler is dying of a rare, incurable disease. You can ask the Ancients for help... if you dare.
 - **Rubicon** - An ancient battlefield filled with drones still guarding it. Defend the drones to claim a valuable reward
+- **Remnants of a Civilisation** - the mysterious remnants of a civilisation are found in the ring of a gas giant. Research them to find out more about who they were and what caused their downfall.
