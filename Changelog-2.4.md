@@ -10,7 +10,7 @@
 - Added an new possible follow-up on Vanilla "Rock Brain" anomaly
 - Added Primitive Civil War Observation Post Event
 - Added two rare events for interactions with Fallen Empires
-- Added Fall of an Empire Primitive Event
+- Added Fall of an Empire Primitive Observation Post Event
 
 ## Special Systems
 - Added "War Games" system and associated events
