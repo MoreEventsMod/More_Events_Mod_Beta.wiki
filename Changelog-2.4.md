@@ -13,11 +13,13 @@
 - Added Fall of an Empire Primitive Observation Post Event
 
 ## Special Systems
+All the systems have random chance to spawn in a particular game. The chance increases with the size of the galaxy
 - Added "War Games" system and associated events
 - Added a unique system featuring an abandoned habitat
 - Added a system with unique primitive civilisation and associated "Ark" event chain
 - Added Rubicon system and associated events
 - Added Crucible system and associated events
+- Added "Broken Clock" system and associated mini-crisis
 
 # Fixes and Improvements
 - Added new event pictures created by Ostninjan to the Pilgrimage and Lunar Age event chains, amongst others.
@@ -55,4 +57,5 @@
 - **Rubicon** - An ancient battlefield filled with drones still guarding it. Defend the drones to claim a valuable reward
 - **Remnants of a Civilisation** - the mysterious remnants of a civilisation are found in the ring of a gas giant. Research them to find out more about who they were and what caused their downfall.
 - **Fall of an Empire** - basically, your observation outpost reports that alien Rome has fallen.
-- **Crucible** - A binary system with a very unusual primitive civilisation living there
+- **Crucible** - A binary system with a very unusual primitive civilisation living there.
+- **Broken Clock** - A system riddled with temporal anomalies. Leads to dangerous, crisis-like event during midgame. You can disable the events using "MEM options menu" edict.
