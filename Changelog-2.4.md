@@ -10,6 +10,7 @@
 - Added an new possible follow-up on Vanilla "Rock Brain" anomaly
 - Added Primitive Civil War Observation Post Event
 - Added two rare events for interactions with Fallen Empires
+- Added Fall of an Empire Primitive Event
 
 ## Special Systems
 - Added "War Games" system and associated events
@@ -52,3 +53,4 @@
 - **Seeking the Help of the Ancients** - your ruler is dying of a rare, incurable disease. You can ask the Ancients for help... if you dare.
 - **Rubicon** - An ancient battlefield filled with drones still guarding it. Defend the drones to claim a valuable reward
 - **Remnants of a Civilisation** - the mysterious remnants of a civilisation are found in the ring of a gas giant. Research them to find out more about who they were and what caused their downfall.
+- **Fall of an Empire** - basically, your observation outpost reports that alien Rome has fallen.
