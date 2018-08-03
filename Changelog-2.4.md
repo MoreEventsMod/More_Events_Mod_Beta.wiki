@@ -4,6 +4,7 @@
 - Added Towers in the Mist anomaly
 - Added Defying Gravity anomaly
 - Added Remnants of a Civilisation anomaly + follow-up events
+- Added Engineered Wildlife anomaly
 
 ## Events
 - Added Black Site event chain
@@ -59,3 +60,4 @@ All the systems have random chance to spawn in a particular game. The chance inc
 - **Fall of an Empire** - basically, your observation outpost reports that alien Rome has fallen.
 - **Crucible** - A binary system with a very unusual primitive civilisation living there.
 - **Broken Clock** - A system riddled with temporal anomalies. Leads to dangerous, crisis-like event during midgame. You can disable the events using "MEM options menu" edict.
+- **Engineered Wildlife** - The wildlife on a planet has either been engineered to look incredibly cute... or be incredibly dangerous.
