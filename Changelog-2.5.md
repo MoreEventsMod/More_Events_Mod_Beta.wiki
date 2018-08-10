@@ -11,7 +11,7 @@ All the systems have random chance to spawn in a particular game. The chance inc
 - 
 
 # Fixes and Improvements
-- 
+- Anomaly force spawning fixed (won't target planets in homesystems as these have prevent_anomaly = yes)
 
 # Longform
 - **
