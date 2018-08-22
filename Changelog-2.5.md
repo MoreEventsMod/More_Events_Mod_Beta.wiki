@@ -15,4 +15,4 @@ All the systems have random chance to spawn in a particular game. The chance inc
 - Fixed a number of missing event / anomaly pics
 
 # Longform
-- *Hive-Nonhive Encounter*: A confused Hive Mind explores the implications of life forms with individual intelligence.
+- **Hive-Nonhive Encounter**: A confused Hive Mind explores the implications of life forms with individual intelligence.
