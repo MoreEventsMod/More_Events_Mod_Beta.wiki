@@ -5,6 +5,7 @@
 
 ## Events
 - Hive-Nonhive Encounter
+- Expanded Under the Blanket with new outcomes
 
 ## Special Systems
 All the systems have random chance to spawn in a particular game. The chance increases with the size of the galaxy
