@@ -15,6 +15,7 @@ All the systems have random chance to spawn in a particular game. The chance inc
 - Anomaly force spawning fixed (won't target planets in homesystems as these have prevent_anomaly = yes)
 - Fixed a number of missing event / anomaly pics
 - Fixed some minor bugs and awkward behaviour
+- The Last Orila and Legacy of the Carcharorion event chains can now be declined for instant influence payout.
 
 # Longform
 - **Hive-Nonhive Encounter**: A confused Hive Mind explores the implications of life forms with individual intelligence.
