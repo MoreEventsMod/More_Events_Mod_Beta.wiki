@@ -18,6 +18,7 @@ All the systems have random chance to spawn in a particular game. The chance inc
 - Fixed some minor bugs and awkward behaviour
 - The Last Orila and Legacy of the Carcharorion event chains can now be declined for instant influence payout.
 - Several anomalies can now produce L-gate clues
+- Added special version of Star Survey description for Gestalt Consciousness
 
 # Longform
 - **Hive-Nonhive Encounter**: A confused Hive Mind explores the implications of life forms with individual intelligence.
