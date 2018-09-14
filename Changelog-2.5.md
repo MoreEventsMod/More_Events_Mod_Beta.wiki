@@ -6,6 +6,7 @@
 ## Events
 - Hive-Nonhive Encounter
 - Expanded Under the Blanket with new outcomes
+- Added Surveyor Probe encounter that can turn into mid-game crisis. 
 
 ## Special Systems
 All the systems have random chance to spawn in a particular game. The chance increases with the size of the galaxy
@@ -19,3 +20,4 @@ All the systems have random chance to spawn in a particular game. The chance inc
 
 # Longform
 - **Hive-Nonhive Encounter**: A confused Hive Mind explores the implications of life forms with individual intelligence.
+- **Surveyor Probe**: Ancient probe making rounds through the galaxy looking for threats to its creators.
