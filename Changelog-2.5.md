@@ -10,6 +10,7 @@
 
 ## Special Systems
 All the systems have random chance to spawn in a particular game. The chance increases with the size of the galaxy
+- Added Orphan Gate system, with associated events and flavour in nearby systems.
 - 
 
 # Fixes and Improvements
@@ -23,3 +24,4 @@ All the systems have random chance to spawn in a particular game. The chance inc
 # Longform
 - **Hive-Nonhive Encounter**: A confused Hive Mind explores the implications of life forms with individual intelligence.
 - **Surveyor Probe**: Ancient probe making rounds through the galaxy looking for threats to its creators.
+- **Orphan Gate**: A disabled gate is drifting through space, surrounded by remains of an advanced civilisation. Where did they go? Will they be back?
