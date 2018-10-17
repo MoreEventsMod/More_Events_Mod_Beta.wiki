@@ -7,6 +7,7 @@
 - Hive-Nonhive Encounter
 - Expanded Under the Blanket with new outcomes
 - Added Surveyor Probe encounter that can turn into mid-game crisis. 
+- Added Lost Robot event
 
 ## Special Systems
 All the systems have random chance to spawn in a particular game. The chance increases with the size of the galaxy
@@ -25,3 +26,4 @@ All the systems have random chance to spawn in a particular game. The chance inc
 - **Hive-Nonhive Encounter**: A confused Hive Mind explores the implications of life forms with individual intelligence.
 - **Surveyor Probe**: Ancient probe making rounds through the galaxy looking for threats to its creators.
 - **Orphan Gate**: A disabled gate is drifting through space, surrounded by remains of an advanced civilisation. Where did they go? Will they be back?
+- **Lost Robot**: One of our mining robot is reported missing. Where could it be and what is it up to?
