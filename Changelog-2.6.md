@@ -19,6 +19,7 @@
   - Story events like the found wreckage to gain the damage modifier against vazurans as well as the extermination event will work with decade pulses instead of mtth to make them more reliable to happen during mid game
   - Vazurans are now affected by the "Defender of the Galaxy" Ascension Perk
   - Added events to inform the player / other players if someone else defeated the Vazurans
+  - Any kind of planetary shield now prevents total annihilation of colonies during raiding events after 100 years
 
 # Longform
 - **Lonely Life Sign:** Somebody left a strange creature on the surface of an asteroid
