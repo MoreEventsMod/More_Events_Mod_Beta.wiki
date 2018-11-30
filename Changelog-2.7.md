@@ -1,0 +1,1 @@
+-Added Gestalt versions of the Vazuran Menace texts
