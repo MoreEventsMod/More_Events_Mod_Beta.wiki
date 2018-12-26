@@ -4,6 +4,10 @@
 # Fixes and improvements
 - Vazuran Menace
   - Added Gestalt versions of the Vazuran Menace texts
+  - removed timed planet modifier after raid and replaced it with the new devastation effect. (currently 100% but might need tweaking)
+- Ancient robots building is now a planetary feature
+- Matrix building is now a planetary feature
+- Abandoned Mecha planet modifier reworked into a planetary feature
 - Removed paradise world modifier from ring worlds and gaia planets
 - Food Constructor
   - Reesan fleet no longer scales with the player, instead posing fixed, medium-level threat.
