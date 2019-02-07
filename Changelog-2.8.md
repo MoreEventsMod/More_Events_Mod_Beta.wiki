@@ -1,5 +1,9 @@
 # Additions
 
 # Fixes and Improvements
-- Alkree homeworld got a fancy new texture. 
-- The country on the other end of Orphan Gate is now called what it should and no technocracy would save them.
+- Surveyor Probe:
+-- Alkree homeworld got a fancy new texture. 
+-- Surveyor fleet is no longer considered a boss, which should help communicating its strength and possibly encourge AI to fight it.
+- Orphan Gate:
+-- The country on the other end of Orphan Gate is now called what it should and no technocracy would save them.
+-- Reduced amount of resources on cluster's planets. Instead Voidhomes are producing resources to sustain the country.
