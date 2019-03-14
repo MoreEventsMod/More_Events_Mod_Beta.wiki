@@ -11,6 +11,7 @@
   - Surveyor fleet is no longer considered a boss, which should help communicating its strength and possibly encourge AI to fight it.
   - Changed model of the probe and its flunkies, making them look more like a probe.
   - Probe will no longer flip to berserker when in player-owned space. Nothing would stop it from flipping right next to player-owned space, but this should reduce needless frustration.
+  - Probe strength overall reduced, and effectiveness of robotomite garrisons is decreased when fighting Merchants' titan or Avengers. Which should make it more likely they will make it to the probe and fight it, inflicting damage they are supposed to.
 - Orphan Gate:
   - The country on the other end of Orphan Gate is now called what it should and no technocracy would save them.
   - Reduced amount of resources on cluster's planets. Instead Voidhomes are producing resources to sustain the country. Destroying Voidhome would deny Sadrell those resources and anger them permanently.
@@ -24,6 +25,7 @@
 - Broken Clock:
   - Event activation pushed further away from mid-game start and their days in the galaxy, as well as pushing their disappearance closer
 - Lunar Age primitives got their armies now.
+- Final system spawned as part of "Food Constructor chain"
 
 # Longform
 - **Haunted System:** Strange signal is being broadcast across the system filled with debris. Solve its mystery and claim a unique ship as a reward. 
