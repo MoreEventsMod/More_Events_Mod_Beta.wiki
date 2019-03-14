@@ -23,9 +23,9 @@
   - prevented event from firing during colonisation
   - all possible outcomes now also involve rare crystals, the event was a net win before, the way it is now should be even more obvious to the player
 - Broken Clock:
-  - Event activation pushed further away from mid-game start and their days in the galaxy, as well as pushing their disappearance closer
+  - Event activation pushed further away from mid-game start and made their inevitable disappearance back into the time rift more likely.
 - Lunar Age primitives got their armies now.
-- Final system spawned as part of "Food Constructor chain"
+- Final system spawned as part of "Food Constructor chain" will no longer have a broken ring segment like it used to. Instead it gets a unique damaged megastructure that can be repaired into size-12 habitat with extra  benefits.
 
 # Longform
 - **Haunted System:** Strange signal is being broadcast across the system filled with debris. Solve its mystery and claim a unique ship as a reward. 
