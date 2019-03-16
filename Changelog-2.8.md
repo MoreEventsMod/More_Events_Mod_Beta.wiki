@@ -16,6 +16,12 @@
   - The country on the other end of Orphan Gate is now called what it should and no technocracy would save them.
   - Reduced amount of resources on cluster's planets. Instead Voidhomes are producing resources to sustain the country. Destroying Voidhome would deny Sadrell those resources and anger them permanently.
   - Gate opening is firmly pushed into mid-game as the fine folks on the other side have mid-game tech.
+- Vazuran Menace:
+  - raids until 2260 can only happen in uncolonized systems, from then on colonies can also be targeted as before
+  - reduced planetary devastation from 100% to 50% and 25% with shield
+  - raids now kill some pops (having a shield reduces casualties to a minimum)
+  - Vazurans are now neutral to ai empires (their raid damage to them is simulated via events as the ai used to suicide their fleets all the time)
+  - added followup event after first colony attack that leads to the planetary shield generator tech
 - Fixed game rule change to allow countries bombard non-hostile primitives once again. (Still need it to help AI deal with Surveyor)
 - Stuck in Glacier anomaly gained a new outcome connected to "Haunted System" addition.
 - Space Crystal Attack:
