@@ -10,6 +10,7 @@
 - Fixed incosistent trigger in crawler storyline event, that caused non-existent country to pop up asking to buy the crawling and allowing you to sell it into nothingness.
 - Fixed incorrect argument in crucible's loop of death and introduced a contingency in case Voldareen get killed in unexpected ways. 
 - Changed the look of enemy ships in the Food Constructor event chain, along with slightly tweaking their stats. 
+- Fixed a trigger in "From Ashes" chain that prevented assimilators from settling newly obtained pops.
 
 # Longform
 - Pale Asteroid - study an asteroid with strange white crystals coming out of it.
