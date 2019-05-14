@@ -1,3 +1,8 @@
+# Additions
+
+## Galactic Features
+- Added new "Pale Asteroid" in a random system.
+
 # Fixes and Improvements
 - Pushed Broken Clock event into early late game, from late mid game. This would probably make more sense.
 - Fixed error in triggers that made Haunted System incredibly unlikely to progress.
@@ -5,3 +10,6 @@
 - Fixed incosistent trigger in crawler storyline event, that caused non-existent country to pop up asking to buy the crawling and allowing you to sell it into nothingness.
 - Fixed incorrect argument in crucible's loop of death and introduced a contingency in case Voldareen get killed in unexpected ways. 
 - Changed the look of enemy ships in the Food Constructor event chain, along with slightly tweaking their stats. 
+
+# Longform
+- Pale Asteroid - study an asteroid with strange white crystals coming out of it.
