@@ -11,6 +11,7 @@
 - Fixed incorrect argument in crucible's loop of death and introduced a contingency in case Voldareen get killed in unexpected ways. 
 - Changed the look of enemy ships in the Food Constructor event chain, along with slightly tweaking their stats. 
 - Fixed a trigger in "From Ashes" chain that prevented assimilators from settling newly obtained pops.
+- Reworked first part of the Orila quest into excavation instead of special project
 
 # Longform
 - Pale Asteroid - study an asteroid with strange white crystals coming out of it.
