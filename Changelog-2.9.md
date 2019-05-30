@@ -12,6 +12,7 @@
 - Changed the look of enemy ships in the Food Constructor event chain, along with slightly tweaking their stats. 
 - Fixed a trigger in "From Ashes" chain that prevented assimilators from settling newly obtained pops.
 - Reworked first part of the Orila quest into excavation instead of special project
+- Shield generators adapted to work on habitats like they do in vanilla since Megacorp (missed that change) but with no graphical effect (like it is already in place for ringworld sections)
 
 # Longform
 - Pale Asteroid - study an asteroid with strange white crystals coming out of it.
