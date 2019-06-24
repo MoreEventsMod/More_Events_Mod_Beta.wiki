@@ -11,6 +11,7 @@
 - Reduced stability hits from Blacksite event to something sane.
 - Defeating surveyor now gets you a relic instead of technology.
 - Pops saved during "From Ashes" event chain should no longer fail to claim the planet and proclaim themselves pre-sapient.
+- Updated broken clock to accommodate changes in ringworld mechanics and maybe event prevent crashes
 
 # Longform
 - Maze: ancient structure hidden away on a planet, ready for your scientists to plunder.
