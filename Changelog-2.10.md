@@ -3,6 +3,7 @@
 ## Archaeological Sites
 - Added "Maze" archaeological site.
 - Added "Lost Planet" archaeological site and associated systems.
+- Added "Agrarian Idyll" archaeological site.
 
 ## Anomalies
 - Added "Dotted" anomaly
@@ -17,5 +18,6 @@
 # Longform
 - Maze: ancient structure hidden away on a planet, ready for your scientists to plunder.
 - Lost Planet: A planet in isolated system holds remnants of a civilisation.
+- Agrarian Idyll: Abandoned farms are found on otherwise uninhabited planet.
 - Dotted: This asteroid has unusual pattern on its surface
 - Mismatched: This moon doesn't belong in this system
