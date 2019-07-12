@@ -5,6 +5,8 @@
 - Added "Lost Planet" archaeological site and associated systems.
 - Added "Agrarian Idyll" archaeological site.
 - Added "At Doom's Gate" archaeological site.
+- Added "Fossilized Skyscraper" archaeological site.
+- Added "Dead and Buried" archaeological site.
 
 ## Anomalies
 - Added "Dotted" anomaly
@@ -15,11 +17,14 @@
 - Defeating surveyor now gets you a relic instead of technology.
 - Pops saved during "From Ashes" event chain should no longer fail to claim the planet and proclaim themselves pre-sapient.
 - Updated broken clock to accommodate changes in ringworld mechanics and maybe event prevent crashes
+- Reworked Wargames story into a dig site.
 
 # Longform
 - Maze: ancient structure hidden away on a planet, ready for your scientists to plunder.
 - Lost Planet: A planet in isolated system holds remnants of a civilisation.
 - Agrarian Idyll: Abandoned farms are found on otherwise uninhabited planet.
 - At Doom's Gate: A long abandoned facility filled with dead bodies waiting for exploration.
+- Fossilized Skyscrapper: Ancient building is found on a tomb world.
+- Dead and Buried: A crashed spaceship is found buried on a planet.
 - Dotted: This asteroid has unusual pattern on its surface
 - Mismatched: This moon doesn't belong in this system
