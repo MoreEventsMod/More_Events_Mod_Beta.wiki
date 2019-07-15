@@ -7,6 +7,7 @@
 - Added "At Doom's Gate" archaeological site.
 - Added "Fossilized Skyscraper" archaeological site.
 - Added "Dead and Buried" archaeological site.
+- Added "Ghost Warship" archaeological site.
 
 ## Anomalies
 - Added "Dotted" anomaly
@@ -26,5 +27,6 @@
 - At Doom's Gate: A long abandoned facility filled with dead bodies waiting for exploration.
 - Fossilized Skyscrapper: Ancient building is found on a tomb world.
 - Dead and Buried: A crashed spaceship is found buried on a planet.
+- Ghost Warship: A ship is found in gas giant's orbit, the crew long dead.
 - Dotted: This asteroid has unusual pattern on its surface
 - Mismatched: This moon doesn't belong in this system
