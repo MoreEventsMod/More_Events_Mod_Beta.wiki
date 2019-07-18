@@ -23,7 +23,7 @@
 - Star Survey projects won't spawn in FE clusters anymore
 - Fixed spawn_anomaly scripts
 - Finding "Ancient Complex" anomaly now triggers remnants story event
-- Elusive Carcosa specieal traits are now added to all organic pops in your empire instead of only your main species
+- Elusive Carcosa special traits are now added to all organic pops in your empire instead of only your main species
 
 # Longform
 - Maze: ancient structure hidden away on a planet, ready for your scientists to plunder.
