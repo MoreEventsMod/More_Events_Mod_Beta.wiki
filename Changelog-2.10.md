@@ -8,6 +8,7 @@
 - Added "Fossilized Skyscraper" archaeological site.
 - Added "Dead and Buried" archaeological site.
 - Added "Ghost Warship" archaeological site.
+- Added reworked "Lava Fortress" as archeological site.
 
 ## Anomalies
 - Added "Dotted" anomaly
@@ -19,6 +20,10 @@
 - Pops saved during "From Ashes" event chain should no longer fail to claim the planet and proclaim themselves pre-sapient.
 - Updated broken clock to accommodate changes in ringworld mechanics and maybe event prevent crashes
 - Reworked Wargames story into a dig site.
+- Star Survey projects won't spawn in FE clusters anymore
+- Fixed spawn_anomaly scripts
+- Finding "Ancient Complex" anomaly now triggers remnants story event
+- Elusive Carcosa specieal traits are now added to all organic pops in your empire instead of only your main species
 
 # Longform
 - Maze: ancient structure hidden away on a planet, ready for your scientists to plunder.
