@@ -27,11 +27,11 @@
 
 # Longform
 - Maze: ancient structure hidden away on a planet, ready for your scientists to plunder.
-- Lost Planet: A planet in isolated system holds remnants of a civilisation.
-- Agrarian Idyll: Abandoned farms are found on otherwise uninhabited planet.
-- At Doom's Gate: A long abandoned facility filled with dead bodies waiting for exploration.
-- Fossilized Skyscrapper: Ancient building is found on a tomb world.
+- Lost Planet: A planet in an isolated system holds remnants of a civilisation long gone.
+- Agrarian Idyll: Abandoned farms are found on an otherwise uninhabited planet.
+- At Doom's Gate: A long abandoned facility filled with dead bodies is waiting for exploration.
+- Fossilized Skyscrapper: An ancient building is found on a tomb world.
 - Dead and Buried: A crashed spaceship is found buried on a planet.
-- Ghost Warship: A ship is found in gas giant's orbit, the crew long dead.
-- Dotted: This asteroid has unusual pattern on its surface
+- Ghost Warship: A ship is found in a gas giant's orbit, the crew long dead.
+- Dotted: This asteroid has an unusual pattern on its surface
 - Mismatched: This moon doesn't belong in this system
