@@ -18,12 +18,13 @@
 - Reduced stability hits from Blacksite event to something sane.
 - Defeating surveyor now gets you a relic instead of technology.
 - Pops saved during "From Ashes" event chain should no longer fail to claim the planet and proclaim themselves pre-sapient.
-- Updated broken clock to accommodate changes in ringworld mechanics and maybe event prevent crashes
-- Reworked Wargames story into a dig site.
+- Updated broken clock to accommodate changes in ringworld mechanics and maybe event prevent crashes. Changed habitats into mining habitats.
+- Reworked Wargames story into a dig site and added modifier as a reward.
 - Star Survey projects won't spawn in FE clusters anymore
-- Fixed spawn_anomaly scripts
+- Fixed spawn_anomaly scripts preventing corruption of certain systems
 - Finding "Ancient Complex" anomaly now triggers remnants story event
 - Elusive Carcosa special traits are now added to all organic pops in your empire instead of only your main species
+- Sulphuric transplant is now an unremovable blocker. Ecumenopolis enthusiasts beware!
 
 # Longform
 - Maze: ancient structure hidden away on a planet, ready for your scientists to plunder.
