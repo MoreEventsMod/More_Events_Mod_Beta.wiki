@@ -6,7 +6,8 @@
 
 # Fixes and Improvements
 - Made additional efforts to keep AI from digging sites before it's supposed to see them.
-- Vestigial Wormhole now spawns an different-looking ship, courtesy of Paragon.
+- Vestigial Wormhole now spawns a different-looking ship, courtesy of Paragon.
+- Added a super-secret technology to clone Crawler. 
 
 # Longform
 - Dread Pirate: Recover a map from destroyed marauder raider, and find a long-lost relic.
