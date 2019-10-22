@@ -1,7 +1,13 @@
 # Additions
 
+- Added "Dread Pirate" event chain
+
 ## Archaeological Sites
-- 
+- Added "Cliffhanger" dig site
+- Added "Through the Fog" dig site
+- Added "Into the Woods" dig site
+- Added "Cold Comfort" dig site
+
 
 ## Anomalies
 - 
@@ -10,6 +16,13 @@
 - Lava Fortress archeological site: removed possible exploit that let the player save the scientist via removing him from the science ship before clicking the option. (Death...finds a way.) The scientist is now saved as an event target in the immediate, which is then targeted in the option rather than the current leader(or nobody).
 - MEM options menu: deactivated in multiplayer as we cannot check who is the host
 - Vazuran Menace: The techs gained from invading the vazuran homeworld can now be "shared" via research treaties. Note: only the player who invaded the vazurans can share the techs. This is to prevent them being spread across the galaxy uncontrollably. Having a research treaty with said player makes the techs available to show up in the tech pool.
+- Made additional efforts to keep AI from digging sites before it's supposed to see them.
+- Vestigial Wormhole now spawns a different-looking ship, courtesy of Paragon.
+- Added a super-secret technology to clone Crawler. 
 
 # Longform
-- 
+- Dread Pirate: Recover a map from destroyed marauder raider, and find a long-lost relic.
+- Cliffhanger: Find out who built a massive structure into a face of a cliff
+- Through the Fog: Explore the ruins on an unusually foggy planet
+- Into the Woods: Abandoned colony on a gaia planet
+- Cold Comfort: Explore the ruins on an abnormally cold planet
