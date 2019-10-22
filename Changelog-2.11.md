@@ -7,6 +7,8 @@
 - Added "Through the Fog" dig site
 - Added "Into the Woods" dig site
 - Added "Cold Comfort" dig site
+- Added "In the Clouds" dig site
+- Added "The Ring Station" dig site, alongside with special system and additional story
 
 
 ## Anomalies
@@ -26,3 +28,5 @@
 - Through the Fog: Explore the ruins on an unusually foggy planet
 - Into the Woods: Abandoned colony on a gaia planet
 - Cold Comfort: Explore the ruins on an abnormally cold planet
+- In the Clouds: Explore an unusual station hidden in gas giant's atmosphere.
+- The Ring Station: Investigate an ancient ring station that is still projecting a shield onto a nearby moon
