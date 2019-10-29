@@ -1,6 +1,7 @@
 # Additions
 
 - Added "Dread Pirate" event chain
+- Added Indomitable Valour, new leviathan for you to kill
 
 ## Archaeological Sites
 - Added "Cliffhanger" dig site
@@ -12,7 +13,7 @@
 
 
 ## Anomalies
-- 
+- Added "On the Rocks" anomaly and associated Sight Unseen chain
 
 # Fixes and improvements
 - Lava Fortress archeological site: removed possible exploit that let the player save the scientist via removing him from the science ship before clicking the option. (Death...finds a way.) The scientist is now saved as an event target in the immediate, which is then targeted in the option rather than the current leader(or nobody).
@@ -30,3 +31,5 @@
 - Cold Comfort: Explore the ruins on an abnormally cold planet
 - In the Clouds: Explore an unusual station hidden in gas giant's atmosphere.
 - The Ring Station: Investigate an ancient ring station that is still projecting a shield onto a nearby moon
+- Indominable Valour: New leviathan specializing with spawning small ships to help itself in battle
+- On the Rocks: Find a piece of alien technology and study it to discover strange new things
