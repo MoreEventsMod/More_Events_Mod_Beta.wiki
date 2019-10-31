@@ -22,6 +22,7 @@
 - Made additional efforts to keep AI from digging sites before it's supposed to see them.
 - Vestigial Wormhole now spawns a different-looking ship, courtesy of Paragon.
 - Added a super-secret technology to clone Crawler. 
+- Removed AI-helper events from some modded relics after discovering that AI knows how to use relics properly
 
 # Longform
 - Dread Pirate: Recover a map from destroyed marauder raider, and find a long-lost relic.
