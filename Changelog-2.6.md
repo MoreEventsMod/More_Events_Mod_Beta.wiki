@@ -9,6 +9,7 @@
 - Made "Vestigial Wormhole" appear in a random system
 
 # Fixes and improvements
+- Converted Remnants of a Civilisation (Llayids) into an archaeological site
 - Added new icons for some event-added traits
 - Added new unique flag for the Surveyor Probe
 - Fixed primitive-related error spam under certain circumstances
