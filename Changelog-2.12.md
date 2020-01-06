@@ -10,6 +10,8 @@
 
 # Fixes and Improvements
 - In the Cloud: Fixed missing option for Rogue Servitors in the final stage of the dig.
+- Dead and Buried: First Sentinel now spawns slightly away from the planet, to prevent rare incidents where it starts bombing planet below at inopportune times.
+- Colony Ship: The target planet is now using positive rather than negative conditions ensuring the ship will target a regular planet and not machine world, or relic world or something like this.
 
 # Longform
 - Beached: Investigate a life sign inside an asteroid.
