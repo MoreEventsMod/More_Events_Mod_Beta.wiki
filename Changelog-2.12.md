@@ -15,6 +15,8 @@
 - At Doom's Gate: Instead of spawning randomly, the dig site has been moved to a special planet, in a system protected by void clouds. This should prevent players from wrecking balance of power early on by gaining a powerful ship.
 - Elusive Carcosa: Fixed crash on mouseover for two of the possible reward options.
 - Vazuran Menace: Added "From the Ashes" origin (similar to remnants origin but with guaranteed vazuran crisis active)
+- Hi there (Vaitral system): Event won't happen every game anymore. Reduced to 1 in 3.
+- Starship of the Fallen (Tombworld Anomaly) no longer spawns an orbital deposit thereby erasing all other planetary deposits. A new rare deposit is spawned in its stead.
 
 # Longform
 - Beached: Investigate a life sign inside an asteroid.
