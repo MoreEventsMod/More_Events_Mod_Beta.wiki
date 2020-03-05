@@ -17,7 +17,7 @@
 - Vazuran Menace: Added "From the Ashes" origin (similar to remnants origin but with guaranteed vazuran crisis active)
 - Hi there (Vaitral system): Event won't happen every game anymore. Reduced to 1 in 3.
 - Starship of the Fallen (Tombworld Anomaly) no longer spawns an orbital deposit thereby erasing all other planetary deposits. A new rare deposit is spawned in its stead.
-- Orphan Gates will now be able to open 10 years into midgame and not 50. 50 years is way too far. Way, way too far.
+- Orphan Gate will now be able to open 10 years into midgame and not 50. 50 years is way too far. Way, way too far.
 
 # Longform
 - Beached: Investigate a life sign inside an asteroid.
