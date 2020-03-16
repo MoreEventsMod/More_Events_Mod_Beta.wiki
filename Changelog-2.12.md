@@ -18,6 +18,7 @@
 - Hi there (Vaitral system): Event won't happen every game anymore. Reduced to 1 in 3.
 - Starship of the Fallen (Tombworld Anomaly) no longer spawns an orbital deposit thereby erasing all other planetary deposits. A new rare deposit is spawned in its stead.
 - Orphan Gate will now be able to open 10 years into midgame and not 50. 50 years is way too far. Way, way too far.
+- Surveyor Probe has received its own portrait and its personality core relic has been updated to match. Thanks Kreitani for help.
 
 # Longform
 - Beached: Investigate a life sign inside an asteroid.
