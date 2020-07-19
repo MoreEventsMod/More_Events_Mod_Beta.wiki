@@ -3,7 +3,11 @@
 # Fixes and improvements
 - Fixed majority of issues with Sadrell Exiles/Archive. They should now get authority, civics, origin and government and avoid extreme overpopulation, disappearing districts and massive unemployment resulting from that. They also should no longer attempt to make a star into their capital. The same should be true of Broken Clock-spawned countries and freebotomites created on defeat of Surveyor Probe.
 - Disabled habitat upgrading decisions on Reesan Habitat.
-- Vazurans are now neutral towards the surveyor probe
+- Vazuran Menace
+  - Vazurans are now neutral towards the surveyor probe
+  - 2 new galactic focus resolutions have been added
+    - the first reduces damage to colonies during raids by 20% (this works in addition to the planetary shield effects)
+    - the second adds 10% sublight speed and 10% damage against vazurans
 - Orila Event Chain
   - Fixed Orila Event not adding the civic in the ethic shift option
   - changes to the government made by the event now do not lead to cooldown anymore, allowing the player to adjust it right after
