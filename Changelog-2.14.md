@@ -14,3 +14,4 @@
 - Space Crystal Attack
   - added a technology, which can appear after the player selected either of the options creating the crystal field planetary feature
   - added two decissions (remove crystal field, seed crystal field (requires tech)) and building crystal harvester (requires tech)
+- Space Race is now initiated by Galactic Community resolution. The proposer will be the first to receive offer to host it, with other viable empires being polled should they refuse.
