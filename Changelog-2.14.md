@@ -17,3 +17,4 @@
   - added two decissions (remove crystal field, seed crystal field (requires tech)) and building crystal harvester (requires tech)
 - Space Race is now initiated by Galactic Community resolution. The proposer will be the first to receive offer to host it, with other viable empires being polled should they refuse.
 - Rogue Servitors are now allowed to adopt the crawler (Not that life extension trait is very useful to them)
+- Fixed missing deposits from Ceaseless Gaze origin
