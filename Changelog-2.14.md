@@ -21,3 +21,4 @@
 - Rogue Servitors are now allowed to adopt the crawler (Not that life extension trait is very useful to them)
 - Fixed missing deposits from Ceaseless Gaze origin
 - Destroying Indomitable Valor now fulfil factions' bloodlust, like with all leviathans.
+- Broken Clock event now should create maxed out habitats that look correctly.
