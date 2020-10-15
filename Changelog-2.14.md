@@ -14,6 +14,7 @@
   - Fixed Orila Event not adding the civic in the ethic shift option
   - removed authority requirement from civic (Would be lame if you had to throw out your immortal chosen one benevolent emperor just to replace him with a stupid oligarchy)
   - changes to the government made by the event now do not lead to cooldown anymore, allowing the player to adjust it right after
+  - "hopefully" finally prevented civic from appearing in randomly generated empires
 - Space Crystal Attack
   - added a technology, which can appear after the player selected either of the options creating the crystal field planetary feature
   - added two decissions (remove crystal field, seed crystal field (requires tech)) and building crystal harvester (requires tech)
