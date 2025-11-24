@@ -20,5 +20,5 @@ Welcome! This wiki documents a variety of important information for the More Eve
 # Links
 * Community discussion: the [Paradox forum thread](https://forum.paradoxplaza.com/forum/index.php?threads/mod-more-events-mod-new-version-1-4-available.945016/) and the [Steam Workshop mod page](http://steamcommunity.com/sharedfiles/filedetails/?id=727000451).
 * Syntax highlighting for coders: [Sublime](https://github.com/Zednosius/StellarisSublime), [Notepad++](https://forum.paradoxplaza.com/forum/index.php?threads/notepad-stellaris-syntax-highlighting-file.938758/)
-* All [vanilla event images](https://tuttu.yo.fr/Stellaris/event_pictures/)
+* All [vanilla event images](https://tuttu.github.io/StellarisAssets/MEM)
 * Search for art assets that we can use for our mod on the Flickr [CC-BY-2.0 search page](https://www.flickr.com/creativecommons/by-2.0/).
